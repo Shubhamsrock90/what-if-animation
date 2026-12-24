@@ -1,12 +1,14 @@
 import React from 'react';
 import { rnd } from '../anim';
-import { DuskSky, Sun } from '../kit';
+import { DuskSky, Sun, NightSky, Stars, Moon, N } from '../kit';
 import { S3 } from '../room';
 import { Glow } from '../light';
 
 // The rooftop at dusk: a big low sun (optionally a clock face), clouds lit from below, the city in three depths with
 // lit windows, a water tower, our roof with string lights between two poles. The turn: `red` floods the sky and the
 // city, `lightsOut` kills the string lights one by one, `blackout` turns the city's windows off in a sweep from the left (raise `cityLit`, about 2.5, so there's plenty to switch off).
+// `night` swaps the dusk for a night sky with stars (and `moon` 0..1, `moonX`, `moonY`, `moonR`: the Moon, which `moonlight` 0..1 turns
+// into a silver rim on the parapet and a cool pool on the deck; `dim` 0..1 darkens the city and sky when the light goes).
 // `low` lowers the camera (the city and roof drop in frame, the lights climb) for looking up at a character.
 /** A sun with a clock face in it: hands that spin, and a crack that draws down it. */
 export const SunClock: React.FC<{ x: number; y: number; r: number; t: number; spin: number; red: number; crack: number }> = ({ x, y, r, t, spin, red, crack }) => (
@@ -66,16 +68,29 @@ const CityLayer: React.FC<{ base: number; h: number; seed: number; color: string
   return <g>{out}</g>;
 };
 
-export const Rooftop: React.FC<{ t: number; sunX?: number; sunY?: number; clock?: boolean; spin?: number; red?: number; crack?: number; lightsOut?: number; blackout?: number; low?: number; cityLit?: number }> = ({
-  t, sunX = 960, sunY = 640, clock = false, spin = 0, red = 0, crack = 0, lightsOut = 0, blackout = 0, low = 0, cityLit = 1,
+export const Rooftop: React.FC<{ t: number; sunX?: number; sunY?: number; clock?: boolean; spin?: number; red?: number; crack?: number; lightsOut?: number; blackout?: number; low?: number; cityLit?: number; night?: boolean; moon?: number; moonX?: number; moonY?: number; moonR?: number; moonlight?: number; dim?: number }> = ({
+  t, sunX = 960, sunY = 640, clock = false, spin = 0, red = 0, crack = 0, lightsOut = 0, blackout = 0, low = 0, cityLit = 1, night = false, moon = 0, moonX = 1250, moonY = 300, moonR = 120, moonlight = 0, dim = 0,
 }) => {
+  const pal = night ? { far: '#1C2850', mid: '#131C3A', tower: '#0E1430', blkL: '#0E1226', blkR: '#0C1022', deck: '#0E1224', par: '#1B2240', pot: '#162038' } : { far: '#6A4A70', mid: '#3E2E52', tower: '#2A2040', blkL: '#21182C', blkR: '#1E1628', deck: '#181220', par: '#2B2230', pot: '#8A5040' };
   const sag = (x: number) => 440 + 80 * (1 - Math.pow((x - 960) / 860, 2)) + Math.sin(t / 22 + x / 400) * 5 * (1 - Math.pow((x - 960) / 860, 2));
   const bulbs = Array.from({ length: 15 }).map((_, i) => 140 + i * 117);
   return (
     <g>
-      <DuskSky id="roof3" horizonY={760} red={red} />
+      {night ? (
+        <g>
+          <NightSky id="roofN" horizonY={760} />
+          <Stars seed={7} x0={-200} y0={-100} w={2320} h={760} t={t} n={90} o={0.85 - dim * 0.3} />
+          {moon > 0 ? (
+            <g opacity={moon}>
+              <Moon x={moonX} y={moonY} r={moonR} />
+            </g>
+          ) : null}
+        </g>
+      ) : (
+        <DuskSky id="roof3" horizonY={760} red={red} />
+      )}
       {/* long clouds lit from below by the low sun */}
-      <g filter="url(#blur6)" opacity={1 - red * 0.6}>
+      <g filter="url(#blur6)" opacity={night ? 0 : 1 - red * 0.6}>
         {[
           [300, 260, 360, 26],
           [1320, 210, 420, 30],
@@ -89,8 +104,8 @@ export const Rooftop: React.FC<{ t: number; sunX?: number; sunY?: number; clock?
           </g>
         ))}
       </g>
-      {clock ? <SunClock x={sunX} y={sunY} r={170} t={t} spin={spin} red={red} crack={crack} /> : <Sun x={sunX} y={sunY} r={170} t={t} red={red} />}
-      {[0, 1, 2, 3].map((i) => {
+      {night ? null : clock ? <SunClock x={sunX} y={sunY} r={170} t={t} spin={spin} red={red} crack={crack} /> : <Sun x={sunX} y={sunY} r={170} t={t} red={red} />}
+      {(night ? [] : [0, 1, 2, 3]).map((i) => {
         const bx = ((200 + t * (1.1 + i * 0.15) + i * 420) % 2300) - 200;
         const by = 220 + i * 34 + Math.sin(t / 18 + i) * 10;
         const fl = Math.sin(t / 2.6 + i * 1.3) * 7;
@@ -99,16 +114,16 @@ export const Rooftop: React.FC<{ t: number; sunX?: number; sunY?: number; clock?
       {/* a low camera (low > 0): the city and the roof drop in frame, the lights climb */}
       <g transform={`translate(0 ${low})`}>
       {/* the city in three depths: hazy, middle, and the near blocks at the edges */}
-      <CityLayer base={790} h={250} seed={21} color={red > 0.5 ? '#4A1A2A' : '#6A4A70'} lit={Math.min(0.9, 0.12 * cityLit)} win="#FFD0A0" t={t} blackout={blackout} />
+      <CityLayer base={790} h={250} seed={21} color={red > 0.5 ? '#4A1A2A' : pal.far} lit={Math.min(0.9, 0.12 * cityLit)} win="#FFD0A0" t={t} blackout={blackout} />
       <rect x={-400} y={600} width={2720} height={240} fill="url(#kitShaft)" opacity={0.5} />
-      <CityLayer base={806} h={200} seed={33} color={red > 0.5 ? '#2E0E1C' : '#3E2E52'} lit={Math.min(0.9, 0.22 * cityLit)} win="#FFC27A" t={t} antennas blackout={blackout} />
+      <CityLayer base={806} h={200} seed={33} color={red > 0.5 ? '#2E0E1C' : pal.mid} lit={Math.min(0.9, 0.22 * cityLit)} win="#FFC27A" t={t} antennas blackout={blackout} />
       {/* a water tower on a nearer roof */}
-      <g fill={red > 0.5 ? '#1E0812' : '#2A2040'}>
-        <path d="M 1510 700 L 1500 790 M 1590 700 L 1600 790 M 1550 700 L 1550 790" stroke={red > 0.5 ? '#1E0812' : '#2A2040'} strokeWidth={8} />
+      <g fill={red > 0.5 ? '#1E0812' : pal.tower}>
+        <path d="M 1510 700 L 1500 790 M 1590 700 L 1600 790 M 1550 700 L 1550 790" stroke={red > 0.5 ? '#1E0812' : pal.tower} strokeWidth={8} />
         <rect x={1494} y={620} width={112} height={84} rx={6} />
         <path d="M 1486 622 L 1550 584 L 1614 622 Z" />
       </g>
-      <rect x={-400} y={170} width={560} height={700} fill="#21182C" />
+      <rect x={-400} y={170} width={560} height={700} fill={pal.blkL} />
       {Array.from({ length: 4 }).map((_, c) =>
         Array.from({ length: 9 }).map((__, rr) => {
           const q = rnd(51, c * 11 + rr);
@@ -116,7 +131,7 @@ export const Rooftop: React.FC<{ t: number; sunX?: number; sunY?: number; clock?
         }),
       )}
       <path d="M 160 170 L 160 870" stroke="#2E2440" strokeWidth={6} />
-      <rect x={1770} y={260} width={600} height={620} fill="#1E1628" />
+      <rect x={1770} y={260} width={600} height={620} fill={pal.blkR} />
       {Array.from({ length: 3 }).map((_, c) =>
         Array.from({ length: 8 }).map((__, rr) => {
           const q = rnd(57, c * 11 + rr);
@@ -126,9 +141,10 @@ export const Rooftop: React.FC<{ t: number; sunX?: number; sunY?: number; clock?
       {/* fire escape on the right block */}
       <path d="M 1770 420 L 1700 420 L 1770 520 L 1700 520 L 1770 620 L 1700 620 L 1770 720" stroke="#120C18" strokeWidth={5} fill="none" />
       {/* our roof: the parapet, then the deck coming toward us */}
-      <rect x={-400} y={790} width={2720} height={34} fill={red > 0.5 ? '#1A0810' : '#2B2230'} />
-      <rect x={-400} y={790} width={2720} height={3} fill={S3.warm} opacity={0.45 * (1 - red)} />
-      <rect x={-400} y={824} width={2720} height={700} fill={red > 0.5 ? '#0E050C' : '#181220'} />
+      <rect x={-400} y={790} width={2720} height={34} fill={red > 0.5 ? '#1A0810' : pal.par} />
+      <rect x={-400} y={790} width={2720} height={3} fill={night ? N.rim : S3.warm} opacity={night ? 0.7 * moonlight : 0.45 * (1 - red)} />
+      {moonlight > 0 ? <ellipse cx={moonX - 120} cy={880} rx={760} ry={90} fill={N.glow} opacity={0.2 * moonlight} filter="url(#blur16)" /> : null}
+      <rect x={-400} y={824} width={2720} height={700} fill={red > 0.5 ? '#0E050C' : pal.deck} />
       {Array.from({ length: 70 }).map((_, i) => (
         <circle key={`gr${i}`} cx={-200 + rnd(61, i) * 2300} cy={840 + rnd(62, i) * 300} r={1.5 + rnd(63, i) * 3} fill="#2A2232" />
       ))}
@@ -154,6 +170,7 @@ export const Rooftop: React.FC<{ t: number; sunX?: number; sunY?: number; clock?
       <rect x={690} y={784} width={16} height={50} fill="#3A3444" />
       <path d="M 1430 840 L 1440 760" stroke="#3A3444" strokeWidth={8} />
       <path d="M 1400 740 Q 1440 700 1490 730 Q 1460 790 1400 740 Z" fill="#4A4454" />
+      {dim > 0 ? <rect x={-400} y={-400} width={2720} height={1900} fill="#02030A" opacity={0.7 * dim} /> : null}
       </g>
       <g transform={`translate(0 ${-low * 0.8})`}>
       {/* string lights between two poles: they go out one by one at the turn */}

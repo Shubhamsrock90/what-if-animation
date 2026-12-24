@@ -1,0 +1,500 @@
+{
+ "slug": "moon-disappeared",
+ "title": "WHAT IF THE MOON DISAPPEARED?",
+ "fps": 30,
+ "total": 1380,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 52,
+   "t0": 0,
+   "t1": 52,
+   "line": "What if the Moon disappeared?"
+  },
+  {
+   "shot": "S2",
+   "a": 52,
+   "b": 79,
+   "t0": 0,
+   "t1": 27,
+   "line": "Poof."
+  },
+  {
+   "shot": "S3",
+   "a": 79,
+   "b": 106,
+   "t0": 0,
+   "t1": 27,
+   "line": "Gone."
+  },
+  {
+   "shot": "S4",
+   "a": 106,
+   "b": 163,
+   "t0": 0,
+   "t1": 57,
+   "line": "But for one point three seconds,"
+  },
+  {
+   "shot": "S5",
+   "a": 163,
+   "b": 199,
+   "t0": 0,
+   "t1": 36,
+   "line": "you'd still see it."
+  },
+  {
+   "shot": "S4",
+   "a": 199,
+   "b": 265,
+   "t0": 62,
+   "t1": 128,
+   "line": "Its last light is still on the way."
+  },
+  {
+   "shot": "S6",
+   "a": 265,
+   "b": 296,
+   "t0": 0,
+   "t1": 31,
+   "line": "That's real."
+  },
+  {
+   "shot": "S7",
+   "a": 296,
+   "b": 345,
+   "t0": 0,
+   "t1": 49,
+   "line": "Then the night goes dark."
+  },
+  {
+   "shot": "S8",
+   "a": 345,
+   "b": 401,
+   "t0": 0,
+   "t1": 56,
+   "line": "No silver rooftops."
+  },
+  {
+   "shot": "S9",
+   "a": 401,
+   "b": 450,
+   "t0": 0,
+   "t1": 49,
+   "line": "No moonlit walks."
+  },
+  {
+   "shot": "S10",
+   "a": 450,
+   "b": 490,
+   "t0": 0,
+   "t1": 40,
+   "line": "Camping trips?"
+  },
+  {
+   "shot": "S11",
+   "a": 490,
+   "b": 525,
+   "t0": 0,
+   "t1": 35,
+   "line": "Pitch black."
+  },
+  {
+   "shot": "S12",
+   "a": 525,
+   "b": 576,
+   "t0": 0,
+   "t1": 51,
+   "line": "Next, the oceans."
+  },
+  {
+   "shot": "S13",
+   "a": 576,
+   "b": 618,
+   "t0": 0,
+   "t1": 42,
+   "line": "The Moon pulls on our tides"
+  },
+  {
+   "shot": "S14",
+   "a": 618,
+   "b": 699,
+   "t0": 0,
+   "t1": 81,
+   "line": "more than twice as hard as the Sun does."
+  },
+  {
+   "shot": "S15",
+   "a": 699,
+   "b": 777,
+   "t0": 0,
+   "t1": 78,
+   "line": "Without it, they'd shrink to less than half."
+  },
+  {
+   "shot": "S16",
+   "a": 777,
+   "b": 809,
+   "t0": 0,
+   "t1": 32,
+   "line": "That's real."
+  },
+  {
+   "shot": "S17",
+   "a": 809,
+   "b": 869,
+   "t0": 0,
+   "t1": 60,
+   "line": "But the real trouble is slow."
+  },
+  {
+   "shot": "S18",
+   "a": 869,
+   "b": 929,
+   "t0": 0,
+   "t1": 60,
+   "line": "The Moon keeps Earth's tilt within about"
+  },
+  {
+   "shot": "S19",
+   "a": 929,
+   "b": 991,
+   "t0": 0,
+   "t1": 62,
+   "line": "two and a half degrees."
+  },
+  {
+   "shot": "S20",
+   "a": 991,
+   "b": 1063,
+   "t0": 0,
+   "t1": 72,
+   "line": "Without it, over millions of years,"
+  },
+  {
+   "shot": "S21",
+   "a": 1063,
+   "b": 1122,
+   "t0": 0,
+   "t1": 59,
+   "line": "that tilt could swing wildly,"
+  },
+  {
+   "shot": "S22",
+   "a": 1122,
+   "b": 1164,
+   "t0": 0,
+   "t1": 42,
+   "line": "and the seasons with it."
+  },
+  {
+   "shot": "S23",
+   "a": 1164,
+   "b": 1195,
+   "t0": 0,
+   "t1": 31,
+   "line": "That's real."
+  },
+  {
+   "shot": "S24",
+   "a": 1195,
+   "b": 1241,
+   "t0": 0,
+   "t1": 46,
+   "line": "So tonight, look up."
+  },
+  {
+   "shot": "S25",
+   "a": 1241,
+   "b": 1295,
+   "t0": 0,
+   "t1": 54,
+   "line": "That glowing rock is quietly"
+  },
+  {
+   "shot": "S26",
+   "a": 1295,
+   "b": 1380,
+   "t0": 0,
+   "t1": 85,
+   "line": "holding your world steady."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "title, wide",
+   "key": 30,
+   "len": 52,
+   "first": 0,
+   "line": "What if the Moon disappeared?",
+   "note": "the premise on the title card over the night roof: Pip and Mo look up at a huge Moon"
+  },
+  {
+   "id": "S2",
+   "size": "low angle",
+   "key": 8,
+   "len": 27,
+   "first": 52,
+   "line": "Poof.",
+   "note": "the Moon goes out in a puff and a ring; empty sky"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "key": 14,
+   "len": 27,
+   "first": 79,
+   "line": "Gone.",
+   "note": "both of them stare up at the empty sky, shocked"
+  },
+  {
+   "id": "S4",
+   "size": "schematic",
+   "key": 50,
+   "len": 128,
+   "first": 106,
+   "line": "But for one point three seconds,",
+   "note": "Earth, the Moon blinks out, its last light keeps crossing the gap; a 1.28 s stopwatch"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "key": 12,
+   "len": 36,
+   "first": 163,
+   "line": "you'd still see it.",
+   "note": "Pip looks up: he can still see the Moon, ghost ring flickering"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 22,
+   "len": 31,
+   "first": 265,
+   "line": "That's real.",
+   "note": "Mo: the last light arrives and the Moon in the background goes out"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "key": 34,
+   "len": 49,
+   "first": 296,
+   "line": "Then the night goes dark.",
+   "note": "the night sinks into dark; only the city windows are lit"
+  },
+  {
+   "id": "S8",
+   "size": "wide, rooftops",
+   "key": 8,
+   "len": 56,
+   "first": 345,
+   "line": "No silver rooftops.",
+   "note": "houses' silver rooflines fade to dark"
+  },
+  {
+   "id": "S9",
+   "size": "wide, tracking",
+   "key": 22,
+   "len": 49,
+   "first": 401,
+   "line": "No moonlit walks.",
+   "note": "the Moon's pool on the path goes out, the two friends walk on, a phone torch clicks on"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "key": 20,
+   "len": 40,
+   "first": 450,
+   "line": "Camping trips?",
+   "note": "a glowing tent, a small fire, no Moon; Pip looks around worried"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 10,
+   "len": 35,
+   "first": 490,
+   "line": "Pitch black.",
+   "note": "pitch black: two eyes, a torch that flickers and dies"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "key": 20,
+   "len": 51,
+   "first": 525,
+   "line": "Next, the oceans.",
+   "note": "the sea washing up the sand in the dark, a lighthouse beam sweeping"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "key": 24,
+   "len": 42,
+   "first": 576,
+   "line": "The Moon pulls on our tides",
+   "note": "Earth's ocean bulges toward the Moon, a PULL arrow"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "key": 44,
+   "len": 81,
+   "first": 618,
+   "line": "more than twice as hard as the Sun does.",
+   "note": "two bars: the Moon's tidal pull 2.2, the Sun's 1.0"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 60,
+   "len": 78,
+   "first": 699,
+   "line": "Without it, they'd shrink to less than half.",
+   "note": "a piling: high-tide line, the water falls to less than half"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "key": 16,
+   "len": 32,
+   "first": 777,
+   "line": "That's real.",
+   "note": "Pip and Mo at the shore, the sea far away"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 40,
+   "len": 60,
+   "first": 809,
+   "line": "But the real trouble is slow.",
+   "note": "a lone Earth, an empty orbit, an hourglass: it's slow"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "key": 30,
+   "len": 60,
+   "first": 869,
+   "line": "The Moon keeps Earth's tilt within about",
+   "note": "Earth with its Moon in orbit; tilt 23.4 degrees, steady"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "key": 40,
+   "len": 62,
+   "first": 929,
+   "line": "two and a half degrees.",
+   "note": "the whole swing: 22.1 to 24.5 degrees, 2.4"
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "key": 50,
+   "len": 72,
+   "first": 991,
+   "line": "Without it, over millions of years,",
+   "note": "the Moon slips away, 10,000,000 years count up, the tilt creeps"
+  },
+  {
+   "id": "S21",
+   "size": "schematic",
+   "key": 24,
+   "len": 59,
+   "first": 1063,
+   "line": "that tilt could swing wildly,",
+   "note": "the tilt swings wildly, the number goes red"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "key": 12,
+   "len": 42,
+   "first": 1122,
+   "line": "and the seasons with it.",
+   "note": "the seasons race past on one tree, in flashes"
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "key": 18,
+   "len": 31,
+   "first": 1164,
+   "line": "That's real.",
+   "note": "Pip, worried"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "key": 44,
+   "len": 46,
+   "first": 1195,
+   "line": "So tonight, look up.",
+   "note": "they look up, and the Moon is back"
+  },
+  {
+   "id": "S25",
+   "size": "extreme close-up",
+   "key": 20,
+   "len": 54,
+   "first": 1241,
+   "line": "That glowing rock is quietly",
+   "note": "the Moon, big, glowing, a slow push-in"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "key": 40,
+   "len": 85,
+   "first": 1295,
+   "line": "holding your world steady.",
+   "note": "the two of them small under the Moon; fade out"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.7,
+   "f": 57
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 8,
+   "f": 57
+  },
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.5,
+   "f": 285
+  },
+  {
+   "kind": "shake",
+   "len": 12,
+   "amp": 6,
+   "f": 1063
+  },
+  {
+   "kind": "flash",
+   "color": "#E8F0FF",
+   "o": 0.3,
+   "f": 1229
+  }
+ ],
+ "audio": {
+  "voiceVol": 0.5664,
+  "sfxVol": 0.8,
+  "musicVol": 0.0665,
+  "voice": "moon-disappeared/voice.wav",
+  "sfx": "moon-disappeared/sfx.wav",
+  "music": "moon-disappeared/music.wav"
+ }
+}

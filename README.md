@@ -35,6 +35,13 @@ shot, so there is nothing to drift.
   October 2026) covers about 40 episodes, but it's for non-commercial use and asks you to credit ElevenLabs, so
   check its terms before you monetise.
 
+### No ElevenLabs key?
+
+`voice.py` falls back to a free neural voice (Microsoft Edge voices through `pip install edge-tts`, no account) with real
+word timings, and `sfx.py` makes clips that are not in the library with numpy (`scripts/synth.py`: ambience, waves, rumble,
+fire, an ambient music bed). `scripts/subtitles.py <slug>` writes an `.srt` from the word timings. The quality is below
+the ElevenLabs path. `studio/src/episodes/moon-disappeared/` ("What if the Moon disappeared?", 46 s) was made this way.
+
 ## Install in Claude Code
 
 Clone it into your skills folder, then set up the studio once:
