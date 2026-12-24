@@ -1,0 +1,717 @@
+{
+ "id": "MoonGone",
+ "slug": "moon-disappeared",
+ "topic": "What if the Moon disappeared?",
+ "title": [
+  "WHAT IF",
+  "THE MOON DISAPPEARED?"
+ ],
+ "accent": "MOON",
+ "power": {
+  "word": "Gone.",
+  "rule": "the Moon vanishes, instantly and completely, tonight",
+  "look": "the sky goes out; a ghost moon of light still travelling; the night and the sea react"
+ },
+ "voice": {
+  "free": {
+   "voice": "en-US-AndrewNeural",
+   "rate": "-8%",
+   "pitch": "-2Hz"
+  }
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.22,
+  "sentence": 0.5,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "premise, first line (the format's standing rule)",
+   "text": "What if the Moon disappeared?"
+  },
+  {
+   "beat": "1 cold open: it goes, and the first real fact",
+   "text": "Poof. Gone. But for one point three seconds, you'd still see it. Its last light is still on the way. That's real."
+  },
+  {
+   "beat": "3 the fun part turns: the night",
+   "text": "Then the night goes dark. No silver rooftops. No moonlit walks. Camping trips? Pitch black."
+  },
+  {
+   "beat": "4 the cost, fact two: the tides",
+   "text": "Next, the oceans. The Moon pulls on our tides more than twice as hard as the Sun does. Without it, they'd shrink to less than half. That's real."
+  },
+  {
+   "beat": "4 the turn, fact three: the tilt",
+   "text": "But the real trouble is slow. The Moon keeps Earth's tilt within about two and a half degrees. Without it, over millions of years, that tilt could swing wildly, and the seasons with it. That's real."
+  },
+  {
+   "beat": "7 closing line",
+   "text": "So tonight, look up. That glowing rock is quietly holding your world steady."
+  }
+ ],
+ "science": [
+  {
+   "claim": "For about 1.3 seconds after the Moon vanished you would still see it.",
+   "working": "Mean Earth-Moon distance 384,400 km. Light speed 299,792 km/s. 384,400 / 299,792 = 1.282 s. Light already on its way keeps arriving until the last of it has crossed the gap. (Its gravity would also stop pulling after the same delay, as changes in gravity travel at light speed.)",
+   "source": "NASA Moon facts (average distance 384,400 km), science.nasa.gov/moon/facts; speed of light, SI definition"
+  },
+  {
+   "claim": "The Moon pulls on Earth's tides more than twice as hard as the Sun; without the Moon, tides would be less than half as big.",
+   "working": "Lunar tidal force is 2.21 times the solar (NASA, quoted in Wikipedia 'Tide'). Spring tide: Moon 69%, Sun 31%. The Sun's tide alone is 1 / 2.21 = 0.45 of the Moon's, so the average tide would fall by about 55% (a first-order estimate: local tides also depend on coastlines and basin resonance).",
+   "source": "NASA (lunar tidal force 2.21x solar); Wikipedia, Tide; NOAA National Ocean Service, tides and the Moon"
+  },
+  {
+   "claim": "The Moon keeps Earth's tilt within about 2.4 degrees; without it the tilt could swing wildly over millions of years.",
+   "working": "Earth's obliquity varies between about 22.1 and 24.5 degrees (range 2.4 degrees) over 41,000 years. Simulations of an Earth without its large Moon find its tilt becomes chaotic over timescales of millions to billions of years (Laskar and Robutel 1993; Lissauer, Barnes and Chambers 2012). The video says 'could', and 'millions of years'.",
+   "source": "Laskar and Robutel, Nature 361, 608 (1993); Lissauer, Barnes and Chambers, Icarus 217, 77 (2012); Quarles et al., arXiv:1911.08431 (Earth's Moon-stabilised variation about 2.4 degrees)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "title, wide",
+   "set": "night rooftop",
+   "key": 30,
+   "note": "the premise on the title card over the night roof: Pip and Mo look up at a huge Moon"
+  },
+  {
+   "id": "S2",
+   "size": "low angle",
+   "set": "night rooftop",
+   "key": 8,
+   "note": "the Moon goes out in a puff and a ring; empty sky"
+  },
+  {
+   "id": "S3",
+   "size": "medium",
+   "set": "night rooftop",
+   "key": 14,
+   "note": "both of them stare up at the empty sky, shocked"
+  },
+  {
+   "id": "S4",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 50,
+   "note": "Earth, the Moon blinks out, its last light keeps crossing the gap; a 1.28 s stopwatch"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "night rooftop (soft)",
+   "key": 12,
+   "note": "Pip looks up: he can still see the Moon, ghost ring flickering"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "set": "night rooftop (soft)",
+   "key": 22,
+   "note": "Mo: the last light arrives and the Moon in the background goes out"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "night rooftop",
+   "key": 34,
+   "note": "the night sinks into dark; only the city windows are lit"
+  },
+  {
+   "id": "S8",
+   "size": "wide, rooftops",
+   "set": "night town",
+   "key": 8,
+   "note": "houses' silver rooflines fade to dark"
+  },
+  {
+   "id": "S9",
+   "size": "wide, tracking",
+   "set": "park path",
+   "key": 22,
+   "note": "the Moon's pool on the path goes out, the two friends walk on, a phone torch clicks on"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "campsite",
+   "key": 20,
+   "note": "a glowing tent, a small fire, no Moon; Pip looks around worried"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "black",
+   "key": 10,
+   "note": "pitch black: two eyes, a torch that flickers and dies"
+  },
+  {
+   "id": "S12",
+   "size": "wide",
+   "set": "beach",
+   "key": 20,
+   "note": "the sea washing up the sand in the dark, a lighthouse beam sweeping"
+  },
+  {
+   "id": "S13",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 24,
+   "note": "Earth's ocean bulges toward the Moon, a PULL arrow"
+  },
+  {
+   "id": "S14",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 44,
+   "note": "two bars: the Moon's tidal pull 2.2, the Sun's 1.0"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "set": "pier piling",
+   "key": 60,
+   "note": "a piling: high-tide line, the water falls to less than half"
+  },
+  {
+   "id": "S16",
+   "size": "medium",
+   "set": "beach",
+   "key": 16,
+   "note": "Pip and Mo at the shore, the sea far away"
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 40,
+   "note": "a lone Earth, an empty orbit, an hourglass: it's slow"
+  },
+  {
+   "id": "S18",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 30,
+   "note": "Earth with its Moon in orbit; tilt 23.4 degrees, steady"
+  },
+  {
+   "id": "S19",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 40,
+   "note": "the whole swing: 22.1 to 24.5 degrees, 2.4"
+  },
+  {
+   "id": "S20",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 50,
+   "note": "the Moon slips away, 10,000,000 years count up, the tilt creeps"
+  },
+  {
+   "id": "S21",
+   "size": "schematic",
+   "set": "schematic",
+   "key": 24,
+   "note": "the tilt swings wildly, the number goes red"
+  },
+  {
+   "id": "S22",
+   "size": "medium",
+   "set": "hill and tree",
+   "key": 12,
+   "note": "the seasons race past on one tree, in flashes"
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "set": "night rooftop (soft)",
+   "key": 18,
+   "note": "Pip, worried"
+  },
+  {
+   "id": "S24",
+   "size": "medium",
+   "set": "night rooftop",
+   "key": 44,
+   "note": "they look up, and the Moon is back"
+  },
+  {
+   "id": "S25",
+   "size": "extreme close-up",
+   "set": "sky",
+   "key": 20,
+   "note": "the Moon, big, glowing, a slow push-in"
+  },
+  {
+   "id": "S26",
+   "size": "wide",
+   "set": "night rooftop",
+   "key": 40,
+   "note": "the two of them small under the Moon; fade out"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "What"
+  },
+  {
+   "shot": "S2",
+   "at": "Poof"
+  },
+  {
+   "shot": "S3",
+   "at": "Gone"
+  },
+  {
+   "shot": "S4",
+   "at": "But"
+  },
+  {
+   "shot": "S5",
+   "at": "you'd"
+  },
+  {
+   "shot": "S4",
+   "at": "Its",
+   "from": 62
+  },
+  {
+   "shot": "S6",
+   "at": "That's"
+  },
+  {
+   "shot": "S7",
+   "at": "Then"
+  },
+  {
+   "shot": "S8",
+   "at": "No"
+  },
+  {
+   "shot": "S9",
+   "at": "No"
+  },
+  {
+   "shot": "S10",
+   "at": "Camping"
+  },
+  {
+   "shot": "S11",
+   "at": "Pitch"
+  },
+  {
+   "shot": "S12",
+   "at": "Next"
+  },
+  {
+   "shot": "S13",
+   "at": "The#2"
+  },
+  {
+   "shot": "S14",
+   "at": "more"
+  },
+  {
+   "shot": "S15",
+   "at": "Without"
+  },
+  {
+   "shot": "S16",
+   "at": "That's"
+  },
+  {
+   "shot": "S17",
+   "at": "But"
+  },
+  {
+   "shot": "S18",
+   "at": "The#2"
+  },
+  {
+   "shot": "S19",
+   "at": "two"
+  },
+  {
+   "shot": "S20",
+   "at": "Without"
+  },
+  {
+   "shot": "S21",
+   "at": "that"
+  },
+  {
+   "shot": "S22",
+   "at": "and"
+  },
+  {
+   "shot": "S23",
+   "at": "That's"
+  },
+  {
+   "shot": "S24",
+   "at": "So"
+  },
+  {
+   "shot": "S25",
+   "at": "That"
+  },
+  {
+   "shot": "S26",
+   "at": "holding"
+  }
+ ],
+ "tail": 1.4,
+ "fx": [
+  {
+   "at": "S2+5",
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.7
+  },
+  {
+   "at": "S2+5",
+   "kind": "shake",
+   "len": 10,
+   "amp": 8
+  },
+  {
+   "at": "S6+20",
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.5
+  },
+  {
+   "at": "S21",
+   "kind": "shake",
+   "len": 12,
+   "amp": 6
+  },
+  {
+   "at": "S24+34",
+   "kind": "flash",
+   "color": "#E8F0FF",
+   "o": 0.3
+  }
+ ],
+ "sound": {
+  "clips": {
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "gulp": [
+    "a nervous cartoon gulp, short",
+    0.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "step": [
+    "a single sneaker footstep on a wooden stair, close",
+    0.5
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "rewind_start": [
+    "a quick reverse swoosh, like a sound being sucked backwards",
+    0.7
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "night_air": [
+    "quiet night air: a faint breeze and distant crickets, no voices",
+    18.0
+   ],
+   "waves": [
+    "gentle ocean waves washing onto a sandy beach at night",
+    12.0
+   ],
+   "rumble": [
+    "a deep low rumble, the ground shifting, rising then fading",
+    2.4
+   ],
+   "fire": [
+    "a small campfire crackling",
+    6.0
+   ],
+   "music_moon": [
+    "slow hushed ambient night music, soft pad and sparse bells, mysterious and wondering, 60 bpm, no vocals",
+    47.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "night_air",
+    0.09,
+    "onset",
+    "S12"
+   ],
+   [
+    "S2+3",
+    "rewind_start",
+    0.5,
+    "peak"
+   ],
+   [
+    "S2+5",
+    "pop",
+    0.55
+   ],
+   [
+    "S2+6",
+    "sparkle",
+    0.35
+   ],
+   [
+    "S2+7",
+    "drone_hit",
+    0.3,
+    "onset",
+    "S4"
+   ],
+   [
+    "S3+19",
+    "gasp",
+    0.4
+   ],
+   [
+    "S4+12",
+    "fall_whoosh",
+    0.3,
+    "peak"
+   ],
+   [
+    "S4+14",
+    "counter_tick",
+    0.22,
+    "onset",
+    "S5"
+   ],
+   [
+    "S4#2",
+    "counter_tick",
+    0.2,
+    "onset",
+    "S6"
+   ],
+   [
+    "S6+20",
+    "pop",
+    0.4
+   ],
+   [
+    "S6+25",
+    "gulp",
+    0.3
+   ],
+   [
+    "real+16",
+    "ding",
+    0.16
+   ],
+   [
+    "real#2+16",
+    "ding",
+    0.16
+   ],
+   [
+    "real#4+16",
+    "ding",
+    0.16
+   ],
+   [
+    "S7+34",
+    "power_down",
+    0.1,
+    "onset",
+    "S8"
+   ],
+   [
+    "S9+30",
+    "copy_click",
+    0.25
+   ],
+   [
+    "S10",
+    "fire",
+    0.3,
+    "onset",
+    "S11"
+   ],
+   [
+    "S11+26",
+    "bulb_pop",
+    0.3
+   ],
+   [
+    "S12",
+    "waves",
+    0.15,
+    "onset",
+    "S14"
+   ],
+   [
+    "S13+4",
+    "select_draw",
+    0.25
+   ],
+   [
+    "S14+6",
+    "counter_tick",
+    0.2,
+    "onset",
+    "S15"
+   ],
+   [
+    "S15",
+    "waves",
+    0.12,
+    "onset",
+    "S17"
+   ],
+   [
+    "S15+24",
+    "fall_whoosh",
+    0.12,
+    "peak"
+   ],
+   [
+    "S15+62",
+    "buzzer",
+    0.1
+   ],
+   [
+    "S19+16",
+    "ding",
+    0.2
+   ],
+   [
+    "S20+8",
+    "counter_tick",
+    0.25,
+    "onset",
+    "S21"
+   ],
+   [
+    "S20+30",
+    "rumble",
+    0.08,
+    "onset",
+    "S22"
+   ],
+   [
+    "S21",
+    "drone_hit",
+    0.1,
+    "onset",
+    "S22"
+   ],
+   [
+    "S21+10",
+    "glitch",
+    0.1
+   ],
+   [
+    "S24",
+    "night_air",
+    0.07,
+    "onset"
+   ],
+   [
+    "S24+34",
+    "sparkle",
+    0.22
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S9+4",
+    "clip": "step",
+    "n": 5,
+    "every": 13,
+    "gain": [
+     0.14,
+     0.2
+    ],
+    "pitch": [
+     0.92,
+     1.08
+    ]
+   },
+   {
+    "at": "S22",
+    "clip": "fall_whoosh",
+    "n": 4,
+    "every": 8,
+    "gain": [
+     0.2,
+     0.28
+    ],
+    "pitch": [
+     0.95,
+     1.15
+    ]
+   }
+  ],
+  "music": {
+   "clip": "music_moon"
+  },
+  "levels": {
+   "sfx_lu": -2.0,
+   "music_lu": -12.0
+  }
+ }
+}

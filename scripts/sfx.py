@@ -24,7 +24,7 @@ import sys, time
 
 import numpy as np
 
-from wi import SR, api, clip_path, credits_used, spent_since, decode, ep_dir, load_episode, load_json, log_cost, loudness, pub_dir, resolve, save_json, stem, write_wav
+from wi import LIB, SR, api, api_key, clip_path, credits_used, spent_since, decode, ep_dir, load_episode, load_json, log_cost, loudness, pub_dir, resolve, save_json, stem, write_wav
 
 slug = sys.argv[1]
 dry = '--dry' in sys.argv
@@ -46,6 +46,30 @@ need = {}
 for name, (prompt, secs) in S['clips'].items():
     need[name] = (prompt, secs, clip_path(name, prompt, secs))
 missing = [n for n, (_, _, p) in need.items() if not p.exists()]
+# No ElevenLabs key: clips missing from the library are made by scripts/synth.py (numpy), kept apart in library/sfx/synth/
+try:
+    api_key()
+    FREE = False
+except SystemExit:
+    FREE = True
+if FREE and missing:
+    import synth
+    LIB_SYNTH = LIB / 'synth'
+    LIB_SYNTH.mkdir(parents=True, exist_ok=True)
+    left = []
+    for n in missing:
+        prompt, secs, p = need[n]
+        sp = LIB_SYNTH / f'{n}-{secs}.wav'
+        if n in synth.RECIPES:
+            if not sp.exists():
+                write_wav(sp, synth.render(n, secs), 0.95)
+                print('  synthesised', n)
+            need[n] = (prompt, secs, sp)
+        else:
+            left.append(n)
+    if left:
+        raise SystemExit(f'No ElevenLabs key and no free recipe in scripts/synth.py for: {", ".join(left)}')
+    missing = []
 print(f'{len(need)} clips, {len(need) - len(missing)} already in the library, {len(missing)} to generate: {", ".join(missing) or "none"}')
 if dry:
     sys.exit(0)

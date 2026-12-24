@@ -38,6 +38,12 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
   is in the loop, they've seen the board.
 - **Every fact is real.** A number in the script is worked out and sourced in the episode's `science` field first.
 
+## No ElevenLabs key
+
+`voice.py` and `sfx.py` fall back on their own (free edge-tts voice; numpy-synthesised clips from `scripts/synth.py`), so an
+episode can be finished with no credentials; say so when you hand it over. `scripts/subtitles.py <slug>` writes an `.srt`.
+A longer episode (the Moon one runs 46 s) just needs more beats and a higher `tail`; `plan.py` and `master.py` don't care.
+
 ## Setup (once per machine)
 
 Needs Node 18+, ffmpeg and ffprobe on the PATH, Python 3.9+ with `numpy` and `Pillow`, and an ElevenLabs key.
