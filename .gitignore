@@ -7,3 +7,4 @@ __pycache__/
 what-if-studio/
 studio/library/sfx/synth/
 studio/public/moon-disappeared/*.wav
+studio/public/gravity-off/*.wav

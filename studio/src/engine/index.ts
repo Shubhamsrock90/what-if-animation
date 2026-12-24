@@ -9,6 +9,8 @@ export * from './furnish';
 export * from './ui';
 export * from './fonts';
 export * from './episode';
+export * from './captions';
+export * from './vertical';
 export * from './sets/study';
 export * from './sets/stairwell';
 export * from './sets/classroom';

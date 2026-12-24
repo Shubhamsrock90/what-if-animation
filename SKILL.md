@@ -44,6 +44,11 @@ schematic for the science beat, a cliffhanger blackout). Read the one closest to
 episode can be finished with no credentials; say so when you hand it over. `scripts/subtitles.py <slug>` writes an `.srt`.
 A longer episode (the Moon one runs 46 s) just needs more beats and a higher `tail`; `plan.py` and `master.py` don't care.
 
+## Vertical (Reels, Shorts)
+
+For a 9:16 episode pass `width: 1080, height: 1920` (and `captions`) to `defineEpisode`, draw with `camV` and keep faces and
+text inside `SAFE` (y 260..1480, x 80..940). See `studio/src/episodes/gravity-off/README.md`.
+
 ## Setup (once per machine)
 
 Needs Node 18+, ffmpeg and ffprobe on the PATH, Python 3.9+ with `numpy` and `Pillow`, and an ElevenLabs key.

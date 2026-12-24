@@ -8,7 +8,8 @@ import { FONT } from '../fonts';
 
 export const SCH = { ground: '#101A2A', grid: '#1C2C44', line: '#F6EFE3', dim: '#7E8DA6', live: '#FF8A3D', glow: '#FFB15A' };
 
-export const Schematic: React.FC<{ t: number; id?: string }> = ({ t, id = 'sch' }) => (
+/** `vertical` draws the sheet for a 1080 x 1920 frame (taller grid, the glow and the registration marks at its corners). */
+export const Schematic: React.FC<{ t: number; id?: string; vertical?: boolean }> = ({ t, id = 'sch', vertical = false }) => (
   <g>
     <defs>
       <pattern id={`${id}grid`} width={40} height={40} patternUnits="userSpaceOnUse">
@@ -22,19 +23,27 @@ export const Schematic: React.FC<{ t: number; id?: string }> = ({ t, id = 'sch' 
         <stop offset="100%" stopColor="#2A4466" stopOpacity={0} />
       </radialGradient>
     </defs>
-    <rect x={-400} y={-400} width={2720} height={1880} fill={SCH.ground} />
-    <circle cx={960} cy={520} r={900} fill={`url(#${id}glow)`} />
+    <rect x={-400} y={-400} width={2720} height={2800} fill={SCH.ground} />
+    <circle cx={vertical ? 540 : 960} cy={vertical ? 900 : 520} r={900} fill={`url(#${id}glow)`} />
     <g transform={`translate(${(t * 0.4) % 40} 0)`}>
-      <rect x={-440} y={-400} width={2800} height={1880} fill={`url(#${id}grid)`} />
-      <rect x={-440} y={-400} width={2800} height={1880} fill={`url(#${id}grid5)`} />
+      <rect x={-440} y={-400} width={2800} height={2800} fill={`url(#${id}grid)`} />
+      <rect x={-440} y={-400} width={2800} height={2800} fill={`url(#${id}grid5)`} />
     </g>
     {/* corner registration marks, like a drawing sheet */}
-    {[
-      [80, 80, 1, 1],
-      [1840, 80, -1, 1],
-      [80, 1000, 1, -1],
-      [1840, 1000, -1, -1],
-    ].map(([x, y, sx, sy], i) => (
+    {(vertical
+      ? [
+          [50, 50, 1, 1],
+          [1030, 50, -1, 1],
+          [50, 1870, 1, -1],
+          [1030, 1870, -1, -1],
+        ]
+      : [
+          [80, 80, 1, 1],
+          [1840, 80, -1, 1],
+          [80, 1000, 1, -1],
+          [1840, 1000, -1, -1],
+        ]
+    ).map(([x, y, sx, sy], i) => (
       <path key={i} d={`M ${x} ${y + sy * 40} L ${x} ${y} L ${x + sx * 40} ${y}`} stroke={SCH.dim} strokeWidth={3} fill="none" />
     ))}
   </g>

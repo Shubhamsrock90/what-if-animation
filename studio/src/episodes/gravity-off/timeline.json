@@ -1,0 +1,487 @@
+{
+ "slug": "gravity-off",
+ "title": "WHAT IF GRAVITY TURNED OFF FOR ONE MINUTE?",
+ "fps": 30,
+ "total": 1339,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 73,
+   "t0": 0,
+   "t1": 73,
+   "line": "What if gravity turned off for one minute?"
+  },
+  {
+   "shot": "S2",
+   "a": 73,
+   "b": 107,
+   "t0": 0,
+   "t1": 34,
+   "line": "Second one."
+  },
+  {
+   "shot": "S3",
+   "a": 107,
+   "b": 147,
+   "t0": 0,
+   "t1": 40,
+   "line": "Nothing falls.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S4",
+   "a": 147,
+   "b": 218,
+   "t0": 0,
+   "t1": 71,
+   "line": "Your coffee becomes a wobbling ball.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S5",
+   "a": 218,
+   "b": 261,
+   "t0": 0,
+   "t1": 43,
+   "line": "Your hair floats.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S6",
+   "a": 261,
+   "b": 325,
+   "t0": 0,
+   "t1": 64,
+   "line": "Nothing pushes back on your feet.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S7",
+   "a": 325,
+   "b": 386,
+   "t0": 0,
+   "t1": 61,
+   "line": "But you don't shoot into space.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S8",
+   "a": 386,
+   "b": 424,
+   "t0": 0,
+   "t1": 38,
+   "line": "After one second,",
+   "look": "gOff"
+  },
+  {
+   "shot": "S8",
+   "a": 424,
+   "b": 504,
+   "t0": 38,
+   "t1": 118,
+   "line": "you've risen one point seven centimetres.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S9",
+   "a": 504,
+   "b": 536,
+   "t0": 0,
+   "t1": 32,
+   "line": "That's real.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S11",
+   "a": 536,
+   "b": 572,
+   "t0": 0,
+   "t1": 36,
+   "line": "Ten seconds in,",
+   "look": "gOff"
+  },
+  {
+   "shot": "S10",
+   "a": 572,
+   "b": 634,
+   "t0": 0,
+   "t1": 62,
+   "line": "you're one point seven metres up.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S12",
+   "a": 634,
+   "b": 678,
+   "t0": 0,
+   "t1": 44,
+   "line": "Your chair, your cat",
+   "look": "gOff"
+  },
+  {
+   "shot": "S13",
+   "a": 678,
+   "b": 733,
+   "t0": 0,
+   "t1": 55,
+   "line": "and your breakfast rise with you.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S14",
+   "a": 733,
+   "b": 799,
+   "t0": 0,
+   "t1": 66,
+   "line": "Your best friend waves from the ceiling.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S15",
+   "a": 799,
+   "b": 833,
+   "t0": 0,
+   "t1": 34,
+   "line": "On the equator,",
+   "look": "gOff"
+  },
+  {
+   "shot": "S17",
+   "a": 833,
+   "b": 874,
+   "t0": 0,
+   "t1": 41,
+   "line": "at sixty seconds,",
+   "look": "gOff"
+  },
+  {
+   "shot": "S16",
+   "a": 874,
+   "b": 933,
+   "t0": 0,
+   "t1": 59,
+   "line": "you're about sixty metres up.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S18",
+   "a": 933,
+   "b": 983,
+   "t0": 0,
+   "t1": 50,
+   "line": "That's twenty storeys.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S19",
+   "a": 983,
+   "b": 1015,
+   "t0": 0,
+   "t1": 32,
+   "line": "That's real.",
+   "look": "gOff"
+  },
+  {
+   "shot": "S20",
+   "a": 1015,
+   "b": 1070,
+   "t0": 0,
+   "t1": 55,
+   "line": "Then gravity comes back.",
+   "look": "gOn"
+  },
+  {
+   "shot": "S21",
+   "a": 1070,
+   "b": 1117,
+   "t0": 0,
+   "t1": 47,
+   "line": "You fall twenty storeys,",
+   "look": "gOn"
+  },
+  {
+   "shot": "S22",
+   "a": 1117,
+   "b": 1190,
+   "t0": 0,
+   "t1": 73,
+   "line": "at over a hundred kilometres an hour.",
+   "look": "gOn"
+  },
+  {
+   "shot": "S23",
+   "a": 1190,
+   "b": 1261,
+   "t0": 0,
+   "t1": 71,
+   "line": "So if gravity ever offers you one minute,"
+  },
+  {
+   "shot": "S24",
+   "a": 1261,
+   "b": 1339,
+   "t0": 0,
+   "t1": 78,
+   "line": "hold on to something."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "title, medium wide",
+   "key": 36,
+   "len": 73,
+   "first": 0,
+   "line": "What if gravity turned off for one minute?",
+   "note": "the premise over the kitchen: Pip and his mug; the mug starts to lift"
+  },
+  {
+   "id": "S2",
+   "size": "insert, graphic",
+   "key": 30,
+   "len": 34,
+   "first": 73,
+   "line": "Second one.",
+   "note": "GRAVITY switch flips to OFF; a stopwatch starts: 0:01"
+  },
+  {
+   "id": "S3",
+   "size": "macro, island top",
+   "key": 34,
+   "len": 40,
+   "first": 107,
+   "line": "Nothing falls.",
+   "note": "cookies, plate and mug lift off the island"
+  },
+  {
+   "id": "S4",
+   "size": "macro",
+   "key": 44,
+   "len": 71,
+   "first": 147,
+   "line": "Your coffee becomes a wobbling ball.",
+   "note": "the coffee leaves the mug as a wobbling ball"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "key": 30,
+   "len": 43,
+   "first": 218,
+   "line": "Your hair floats.",
+   "note": "Mo laughs as his curls lift off in wisps"
+  },
+  {
+   "id": "S6",
+   "size": "medium, full body",
+   "key": 50,
+   "len": 64,
+   "first": 261,
+   "line": "Nothing pushes back on your feet.",
+   "note": "Pip's feet leave the floor, the contact shadow thins"
+  },
+  {
+   "id": "S7",
+   "size": "graphic",
+   "key": 30,
+   "len": 61,
+   "first": 325,
+   "line": "But you don't shoot into space.",
+   "note": "Earth below, an arrow up into space, struck out"
+  },
+  {
+   "id": "S8",
+   "size": "macro, floor level",
+   "key": 110,
+   "len": 118,
+   "first": 386,
+   "line": "After one second,",
+   "note": "a shoe, a ruler in cm: the gap opens to 1.7 cm"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 24,
+   "len": 32,
+   "first": 504,
+   "line": "That's real.",
+   "note": "Pip, smug; a green tick pops: it's real"
+  },
+  {
+   "id": "S11",
+   "size": "insert, graphic",
+   "key": 40,
+   "len": 36,
+   "first": 536,
+   "line": "Ten seconds in,",
+   "note": "the stopwatch runs 0:01 to 0:10"
+  },
+  {
+   "id": "S10",
+   "size": "medium wide",
+   "key": 50,
+   "len": 62,
+   "first": 572,
+   "line": "you're one point seven metres up.",
+   "note": "Pip floats up the kitchen wall, 1.7 m"
+  },
+  {
+   "id": "S12",
+   "size": "medium wide",
+   "key": 36,
+   "len": 44,
+   "first": 634,
+   "line": "Your chair, your cat",
+   "note": "a chair and the cat rise"
+  },
+  {
+   "id": "S13",
+   "size": "macro",
+   "key": 40,
+   "len": 55,
+   "first": 678,
+   "line": "and your breakfast rise with you.",
+   "note": "breakfast floats: plate, cookies, a milk ball"
+  },
+  {
+   "id": "S14",
+   "size": "medium wide, high",
+   "key": 40,
+   "len": 66,
+   "first": 733,
+   "line": "Your best friend waves from the ceiling.",
+   "note": "Mo waves from the ceiling; Pip waves back from below"
+  },
+  {
+   "id": "S15",
+   "size": "graphic",
+   "key": 40,
+   "len": 34,
+   "first": 799,
+   "line": "On the equator,",
+   "note": "Earth with the equator lit and a pin on it"
+  },
+  {
+   "id": "S17",
+   "size": "insert, graphic",
+   "key": 50,
+   "len": 41,
+   "first": 833,
+   "line": "at sixty seconds,",
+   "note": "the stopwatch runs 0:10 to 1:00"
+  },
+  {
+   "id": "S16",
+   "size": "tall wide, rising",
+   "key": 56,
+   "len": 59,
+   "first": 874,
+   "line": "you're about sixty metres up.",
+   "note": "Pip rises past a metre ruler to 60 m above the tower"
+  },
+  {
+   "id": "S18",
+   "size": "tall, facade",
+   "key": 60,
+   "len": 50,
+   "first": 933,
+   "line": "That's twenty storeys.",
+   "note": "twenty storeys: the tower's rows light up from the bottom"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 24,
+   "len": 32,
+   "first": 983,
+   "line": "That's real.",
+   "note": "Pip, worried; a tick pops"
+  },
+  {
+   "id": "S20",
+   "size": "tall wide",
+   "key": 44,
+   "len": 55,
+   "first": 1015,
+   "line": "Then gravity comes back.",
+   "note": "gravity comes back: a flash, everything starts to drop"
+  },
+  {
+   "id": "S21",
+   "size": "tall, tracking down",
+   "key": 34,
+   "len": 47,
+   "first": 1070,
+   "line": "You fall twenty storeys,",
+   "note": "the fall past the tower, streaks rising"
+  },
+  {
+   "id": "S22",
+   "size": "close-up, graphic",
+   "key": 30,
+   "len": 73,
+   "first": 1117,
+   "line": "at over a hundred kilometres an hour.",
+   "note": "Pip's face, the speed dial reads 100+ km/h, the ground rising"
+  },
+  {
+   "id": "S23",
+   "size": "medium, low",
+   "key": 20,
+   "len": 71,
+   "first": 1190,
+   "line": "So if gravity ever offers you one minute,",
+   "note": "the landing: squash, dust, dizzy stars"
+  },
+  {
+   "id": "S24",
+   "size": "medium wide",
+   "key": 56,
+   "len": 78,
+   "first": 1261,
+   "line": "hold on to something.",
+   "note": "Pip hugs a lamp post while the mug, chair, cat and a cookie drift up; fade out"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.55,
+   "f": 77
+  },
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.7,
+   "f": 1035
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 9,
+   "f": 1035
+  },
+  {
+   "kind": "shake",
+   "len": 12,
+   "amp": 16,
+   "f": 1198
+  },
+  {
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.3,
+   "f": 1198
+  }
+ ],
+ "audio": {
+  "voice": "gravity-off/voice.wav",
+  "sfx": "gravity-off/sfx.wav",
+  "voiceVol": 0.6139,
+  "sfxVol": 0.8,
+  "music": "gravity-off/music.wav",
+  "musicVol": 0.0614
+ }
+}
