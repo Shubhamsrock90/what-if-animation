@@ -89,7 +89,7 @@ export const S3: React.FC<ShotProps> = ({ t, len }) => {
 };
 
 // ---------- S4: the schematic: the Moon blinks out, its last light keeps crossing the gap (1.28 s) ----------
-const Earth: React.FC<{ x: number; y: number; r: number; t: number; id: string; tilt?: number; axis?: boolean; spin?: number }> = ({ x, y, r, t, id, tilt = 0, axis = false, spin = 0.5 }) => {
+export const Earth: React.FC<{ x: number; y: number; r: number; t: number; id: string; tilt?: number; axis?: boolean; spin?: number }> = ({ x, y, r, t, id, tilt = 0, axis = false, spin = 0.5 }) => {
   const shift = (t * spin) % (r * 3.2);
   return (
     <g transform={`translate(${x} ${y}) rotate(${tilt})`}>

@@ -1,0 +1,639 @@
+{
+ "id": "GravityOff",
+ "slug": "gravity-off",
+ "format": "vertical 1080x1920 (9:16), Reels and Shorts",
+ "topic": "What if gravity turned off for one minute?",
+ "title": [
+  "WHAT IF",
+  "GRAVITY",
+  "TURNED OFF",
+  "FOR ONE MINUTE?"
+ ],
+ "power": {
+  "word": "Gravity off.",
+  "rule": "gravity stops for exactly one minute, everywhere, then comes straight back",
+  "look": "a GRAVITY OFF chip with a running clock; GRAVITY ON when it returns"
+ },
+ "voice": {
+  "free": {
+   "voice": "en-US-AndrewNeural",
+   "rate": "-10%",
+   "pitch": "-2Hz"
+  }
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.22,
+  "sentence": 0.5,
+  "question": 0.55
+ },
+ "script": [
+  {
+   "beat": "premise, first line (the format's standing rule)",
+   "text": "What if gravity turned off for one minute?"
+  },
+  {
+   "beat": "1 cold open: second one, the fun",
+   "text": "Second one. Nothing falls. Your coffee becomes a wobbling ball. Your hair floats. Nothing pushes back on your feet."
+  },
+  {
+   "beat": "4 fact one: you don't shoot into space",
+   "text": "But you don't shoot into space. After one second, you've risen one point seven centimetres. That's real."
+  },
+  {
+   "beat": "3 escalation: ten seconds",
+   "text": "Ten seconds in, you're one point seven metres up. Your chair, your cat and your breakfast rise with you. Your best friend waves from the ceiling."
+  },
+  {
+   "beat": "4 fact two: sixty seconds",
+   "text": "On the equator, at sixty seconds, you're about sixty metres up. That's twenty storeys. That's real."
+  },
+  {
+   "beat": "twist: it comes back",
+   "text": "Then gravity comes back. You fall twenty storeys, at over a hundred kilometres an hour."
+  },
+  {
+   "beat": "7 closing line",
+   "text": "So if gravity ever offers you one minute, hold on to something."
+  }
+ ],
+ "science": [
+  {
+   "claim": "At the equator, with gravity off, a free body drifts up 1.7 cm in 1 s, 1.7 m in 10 s and about 61 m in 60 s.",
+   "working": "With gravity gone nothing holds you to the rotating ground, so you travel in a straight line at the ground's speed (465 m/s at the equator) while the surface curves away beneath you. Height h = R (1/cos(w t) - 1), about 1/2 w^2 R t^2, with w = 7.2921e-5 rad/s (Earth's rotation rate) and R = 6,378,137 m (equatorial radius). w^2 R = 0.0339 m/s^2. t = 1 s: 0.017 m. t = 10 s: 1.70 m. t = 60 s: 61.0 m (exact form 61.05 m). Less than this away from the equator (the effect scales with cos^2 of latitude). The calculation ignores the atmosphere and the rock under your feet, which the script says by naming the equator and by 'one minute' only; it is a first-order estimate for a free body.",
+   "source": "IERS / IAU: Earth's rotation rate 7.2921159e-5 rad/s; WGS 84 equatorial radius 6,378,137 m"
+  },
+  {
+   "claim": "60 m is about twenty storeys.",
+   "working": "A storey is about 3 m. 61 / 3 = 20.3.",
+   "source": "typical floor-to-floor height of 3 m (building codes and the Council on Tall Buildings and Urban Habitat's floor counts)"
+  },
+  {
+   "claim": "Falling that 61 m when gravity returns, you hit the ground at over 100 km/h.",
+   "working": "No air: v = sqrt(2 g h) = sqrt(2 x 9.81 x 61) = 34.6 m/s = 124.6 km/h. With drag for a person falling belly-down (terminal speed about 55 m/s, 200 km/h): v = vt sqrt(1 - exp(-2 g h / vt^2)) = 55 x sqrt(1 - exp(-0.396)) = 31.4 m/s = 113 km/h. Over 100 km/h either way.",
+   "source": "free-fall kinematics; terminal velocity of a belly-to-earth skydiver, about 55 m/s (200 km/h)"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "title, medium wide",
+   "set": "kitchen",
+   "key": 36,
+   "note": "the premise over the kitchen: Pip and his mug; the mug starts to lift"
+  },
+  {
+   "id": "S2",
+   "size": "insert, graphic",
+   "set": "schematic",
+   "key": 30,
+   "note": "GRAVITY switch flips to OFF; a stopwatch starts: 0:01"
+  },
+  {
+   "id": "S3",
+   "size": "macro, island top",
+   "set": "kitchen",
+   "key": 34,
+   "note": "cookies, plate and mug lift off the island"
+  },
+  {
+   "id": "S4",
+   "size": "macro",
+   "set": "kitchen (soft)",
+   "key": 44,
+   "note": "the coffee leaves the mug as a wobbling ball"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "kitchen (soft)",
+   "key": 30,
+   "note": "Mo laughs as his curls lift off in wisps"
+  },
+  {
+   "id": "S6",
+   "size": "medium, full body",
+   "set": "kitchen",
+   "key": 50,
+   "note": "Pip's feet leave the floor, the contact shadow thins"
+  },
+  {
+   "id": "S7",
+   "size": "graphic",
+   "set": "schematic",
+   "key": 30,
+   "note": "Earth below, an arrow up into space, struck out"
+  },
+  {
+   "id": "S8",
+   "size": "macro, floor level",
+   "set": "bedroom floor",
+   "key": 110,
+   "note": "a shoe, a ruler in cm: the gap opens to 1.7 cm"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "kitchen (soft)",
+   "key": 24,
+   "note": "Pip, smug; a green tick pops: it's real"
+  },
+  {
+   "id": "S11",
+   "size": "insert, graphic",
+   "set": "schematic",
+   "key": 40,
+   "note": "the stopwatch runs 0:01 to 0:10"
+  },
+  {
+   "id": "S10",
+   "size": "medium wide",
+   "set": "kitchen",
+   "key": 50,
+   "note": "Pip floats up the kitchen wall, 1.7 m"
+  },
+  {
+   "id": "S12",
+   "size": "medium wide",
+   "set": "kitchen",
+   "key": 36,
+   "note": "a chair and the cat rise"
+  },
+  {
+   "id": "S13",
+   "size": "macro",
+   "set": "kitchen (soft)",
+   "key": 40,
+   "note": "breakfast floats: plate, cookies, a milk ball"
+  },
+  {
+   "id": "S14",
+   "size": "medium wide, high",
+   "set": "kitchen",
+   "key": 40,
+   "note": "Mo waves from the ceiling; Pip waves back from below"
+  },
+  {
+   "id": "S15",
+   "size": "graphic",
+   "set": "schematic",
+   "key": 40,
+   "note": "Earth with the equator lit and a pin on it"
+  },
+  {
+   "id": "S17",
+   "size": "insert, graphic",
+   "set": "schematic",
+   "key": 50,
+   "note": "the stopwatch runs 0:10 to 1:00"
+  },
+  {
+   "id": "S16",
+   "size": "tall wide, rising",
+   "set": "city at dusk",
+   "key": 56,
+   "note": "Pip rises past a metre ruler to 60 m above the tower"
+  },
+  {
+   "id": "S18",
+   "size": "tall, facade",
+   "set": "city at dusk",
+   "key": 60,
+   "note": "twenty storeys: the tower's rows light up from the bottom"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "set": "dusk (soft)",
+   "key": 24,
+   "note": "Pip, worried; a tick pops"
+  },
+  {
+   "id": "S20",
+   "size": "tall wide",
+   "set": "city at dusk",
+   "key": 44,
+   "note": "gravity comes back: a flash, everything starts to drop"
+  },
+  {
+   "id": "S21",
+   "size": "tall, tracking down",
+   "set": "city at dusk",
+   "key": 34,
+   "note": "the fall past the tower, streaks rising"
+  },
+  {
+   "id": "S22",
+   "size": "close-up, graphic",
+   "set": "dusk",
+   "key": 30,
+   "note": "Pip's face, the speed dial reads 100+ km/h, the ground rising"
+  },
+  {
+   "id": "S23",
+   "size": "medium, low",
+   "set": "rooftop at dusk",
+   "key": 20,
+   "note": "the landing: squash, dust, dizzy stars"
+  },
+  {
+   "id": "S24",
+   "size": "medium wide",
+   "set": "rooftop at dusk",
+   "key": 56,
+   "note": "Pip hugs a lamp post while the mug, chair, cat and a cookie drift up; fade out"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "What"
+  },
+  {
+   "shot": "S2",
+   "at": "Second"
+  },
+  {
+   "shot": "S3",
+   "at": "Nothing",
+   "look": "gOff"
+  },
+  {
+   "shot": "S4",
+   "at": "Your",
+   "look": "gOff"
+  },
+  {
+   "shot": "S5",
+   "at": "Your",
+   "look": "gOff"
+  },
+  {
+   "shot": "S6",
+   "at": "Nothing",
+   "look": "gOff"
+  },
+  {
+   "shot": "S7",
+   "at": "But",
+   "look": "gOff"
+  },
+  {
+   "shot": "S8",
+   "at": "After",
+   "look": "gOff"
+  },
+  {
+   "shot": "S8",
+   "at": "you've",
+   "look": "gOff",
+   "from": 38
+  },
+  {
+   "shot": "S9",
+   "at": "That's",
+   "look": "gOff"
+  },
+  {
+   "shot": "S11",
+   "at": "Ten",
+   "look": "gOff"
+  },
+  {
+   "shot": "S10",
+   "at": "you're",
+   "look": "gOff"
+  },
+  {
+   "shot": "S12",
+   "at": "Your",
+   "look": "gOff"
+  },
+  {
+   "shot": "S13",
+   "at": "and",
+   "look": "gOff"
+  },
+  {
+   "shot": "S14",
+   "at": "Your#2",
+   "look": "gOff"
+  },
+  {
+   "shot": "S15",
+   "at": "On",
+   "look": "gOff"
+  },
+  {
+   "shot": "S17",
+   "at": "at",
+   "look": "gOff"
+  },
+  {
+   "shot": "S16",
+   "at": "you're",
+   "look": "gOff"
+  },
+  {
+   "shot": "S18",
+   "at": "That's",
+   "look": "gOff"
+  },
+  {
+   "shot": "S19",
+   "at": "That's",
+   "look": "gOff"
+  },
+  {
+   "shot": "S20",
+   "at": "Then",
+   "look": "gOn"
+  },
+  {
+   "shot": "S21",
+   "at": "You",
+   "look": "gOn"
+  },
+  {
+   "shot": "S22",
+   "at": "at",
+   "look": "gOn"
+  },
+  {
+   "shot": "S23",
+   "at": "So"
+  },
+  {
+   "shot": "S24",
+   "at": "hold"
+  }
+ ],
+ "tail": 1.6,
+ "fx": [
+  {
+   "at": "S2+4",
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.55
+  },
+  {
+   "at": "S20+20",
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.7
+  },
+  {
+   "at": "S20+20",
+   "kind": "shake",
+   "len": 10,
+   "amp": 9
+  },
+  {
+   "at": "S23+8",
+   "kind": "shake",
+   "len": 12,
+   "amp": 16
+  },
+  {
+   "at": "S23+8",
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.3
+  }
+ ],
+ "sound": {
+  "clips": {
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "rewind_start": [
+    "a quick reverse swoosh, like a sound being sucked backwards",
+    0.7
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "power_hum": [
+    "a deep electrical power grid hum swelling louder, transformers buzzing, rising",
+    3.0
+   ],
+   "land": [
+    "a heavy body landing flat on a wooden floor, cartoon thud",
+    0.6
+   ],
+   "dizzy": [
+    "cartoon dizzy birds tweeting in a circle after a bonk",
+    1.4
+   ],
+   "cat_chirp": [
+    "a cat making a short curious chirp meow",
+    0.6
+   ],
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "clink": [
+    "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
+    0.7
+   ],
+   "copy_click": [
+    "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+    0.5
+   ],
+   "music_float": [
+    "light floaty playful ambient music, soft plucks and a warm pad, 96 bpm, no vocals",
+    47.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.08,
+    "onset",
+    "S3"
+   ],
+   [
+    "S2+4",
+    "switch_off",
+    0.12
+   ],
+   [
+    "S3+8",
+    "rewind_start",
+    0.15,
+    "peak"
+   ],
+   [
+    "S3+14",
+    "clink",
+    0.15
+   ],
+   [
+    "S4+10",
+    "pop",
+    0.1
+   ],
+   [
+    "S5+8",
+    "sparkle",
+    0.15
+   ],
+   [
+    "S6+16",
+    "rewind_start",
+    0.15,
+    "peak"
+   ],
+   [
+    "S7+16",
+    "buzzer",
+    0.09
+   ],
+   [
+    "S8#2+4",
+    "counter_tick",
+    0.1,
+    "onset",
+    "S9"
+   ],
+   [
+    "real+16",
+    "ding",
+    0.14
+   ],
+   [
+    "real#2+16",
+    "ding",
+    0.14
+   ],
+   [
+    "S11+2",
+    "counter_tick",
+    0.1,
+    "onset",
+    "S10"
+   ],
+   [
+    "S17+2",
+    "counter_tick",
+    0.1,
+    "onset",
+    "S16"
+   ],
+   [
+    "S10+14",
+    "sparkle",
+    0.12
+   ],
+   [
+    "S12+10",
+    "cat_chirp",
+    0.1
+   ],
+   [
+    "S14+24",
+    "sparkle",
+    0.1
+   ],
+   [
+    "S16+8",
+    "rewind_start",
+    0.15,
+    "peak"
+   ],
+   [
+    "S18+8",
+    "counter_tick",
+    0.1,
+    "onset",
+    "S19"
+   ],
+   [
+    "S20+20",
+    "switch_off",
+    0.25
+   ],
+   [
+    "S20+20",
+    "drone_hit",
+    0.08
+   ],
+   [
+    "S23+8",
+    "land",
+    0.35
+   ],
+   [
+    "S23+16",
+    "dizzy",
+    0.1
+   ],
+   [
+    "S24+8",
+    "rewind_start",
+    0.15,
+    "peak"
+   ],
+   [
+    "S24+34",
+    "cat_chirp",
+    0.1
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S21+2",
+    "clip": "fall_whoosh",
+    "n": 4,
+    "every": 10,
+    "gain": [
+     0.1,
+     0.15
+    ],
+    "pitch": [
+     0.7,
+     0.9
+    ]
+   }
+  ],
+  "music": {
+   "clip": "music_float"
+  },
+  "levels": {
+   "sfx_lu": -2.0,
+   "music_lu": -12.0
+  }
+ }
+}

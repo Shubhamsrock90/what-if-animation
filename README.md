@@ -42,6 +42,12 @@ word timings, and `sfx.py` makes clips that are not in the library with numpy (`
 fire, an ambient music bed). `scripts/subtitles.py <slug>` writes an `.srt` from the word timings. The quality is below
 the ElevenLabs path. `studio/src/episodes/moon-disappeared/` ("What if the Moon disappeared?", 46 s) was made this way.
 
+### Vertical episodes (Reels, Shorts)
+
+`defineEpisode(id, { width: 1080, height: 1920, captions: { words } ... })` makes a 9:16 episode with burned-in captions
+and the platforms' safe area (`SAFE` in `studio/src/engine/vertical.tsx`). `studio/src/episodes/gravity-off/` ("What if
+gravity turned off for one minute?", 44.7 s) is the example; its README lists the vertical building blocks.
+
 ## Install in Claude Code
 
 Clone it into your skills folder, then set up the studio once:

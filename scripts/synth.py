@@ -143,6 +143,43 @@ def music_moon(secs, rng):
     return _fade(out / (np.abs(out).max() + 1e-9), 1.0, 1.5)
 
 
+@recipe('music_float')
+def music_float(secs, rng):
+    """A light, floaty bed for a playful episode: soft plucked arpeggios over a slow pad, 96 bpm, C major pentatonic. The
+    arpeggio thins out and rises as the episode goes on, and the last bar is one open chord."""
+    n = int(secs * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    beat = 60 / 96
+    scale = [261.63, 293.66, 329.63, 392.0, 440.0, 523.25, 587.33, 659.25, 784.0]
+    chords = [(130.81, [0, 2, 4]), (110.0, [0, 2, 5]), (87.31, [1, 3, 5]), (98.0, [0, 3, 6])]
+    bars = int(secs / (beat * 4)) + 1
+    for b in range(bars):
+        root, idx = chords[b % 4]
+        a = int(b * beat * 4 * SR)
+        last = (secs - b * beat * 4) < beat * 4 * 1.5
+        ln = int(min(n - a, (beat * 4 + 1.2) * SR))
+        if ln <= 0:
+            break
+        tt = np.arange(ln) / SR
+        env = np.minimum(1, tt / 0.8) * np.exp(-np.maximum(0, tt - beat * 4) / 0.7)
+        pad = np.sin(2 * np.pi * root * tt) + 0.5 * np.sin(2 * np.pi * root * 2.005 * tt) + 0.3 * np.sin(2 * np.pi * root * 3 * tt)
+        out[a:a + ln] += pad * env * 0.5
+        steps = 8
+        for k in range(steps):
+            if last and k > 0:
+                break
+            note = scale[(idx[k % 3] + (k // 3) * 2 + (b // 4)) % len(scale)]
+            s0 = a + int(k * beat * 0.5 * SR)
+            pl = int(0.7 * SR)
+            if s0 + pl >= n:
+                break
+            tp = np.arange(pl) / SR
+            pluck = np.exp(-tp / 0.18) * (np.sin(2 * np.pi * note * tp) + 0.4 * np.sin(2 * np.pi * note * 2 * tp) * np.exp(-tp / 0.08))
+            out[s0:s0 + pl] += pluck * (0.55 if k % 2 == 0 else 0.35)
+    return _fade(out / (np.abs(out).max() + 1e-9), 0.8, 1.6)
+
+
 def render(name, secs):
     if name not in RECIPES:
         raise KeyError(name)

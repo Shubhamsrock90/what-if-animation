@@ -32,3 +32,7 @@ export const camT = (cx: number, cy: number, s: number) => `translate(960 540) s
 /** A short, decaying camera shake for a hit inside a shot (the engine has its own for cue-driven shakes). */
 export const shake = (t: number, from: number, len = 8, amp = 10) =>
   t >= from && t < from + len ? { x: Math.sin(t * 2.9) * amp * (1 - (t - from) / len), y: Math.cos(t * 3.7) * amp * 0.7 * (1 - (t - from) / len) } : { x: 0, y: 0 };
+
+/** The camera for a vertical (1080 x 1920) episode: centre the world point (cx, cy) on screen at zoom s. Sets drawn in their
+ *  native 1920 x 1080 world work too: at zoom 1.6 or more a 1080-wide frame shows 675 world units across and 1200 down. */
+export const camV = (cx: number, cy: number, s: number) => `translate(540 960) scale(${s}) translate(${-cx} ${-cy})`;
