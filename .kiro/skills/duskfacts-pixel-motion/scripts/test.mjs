@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {sparkPoints,pngName} from './effects.mjs';
+import {frogTestPose,blitScene} from './pixel-motion.mjs';
+const args={frame:50,start:45};
+const burst=sparkPoints(args);
+assert.ok(burst.length>0);
+assert.deepEqual(sparkPoints({...args,frame:44}),[]);
+assert.deepEqual(sparkPoints({...args,frame:70}),[]);
+assert.deepEqual(sparkPoints(args),burst);
+assert.equal(pngName(0),'frog/frame_0001.png');
+assert.equal(pngName(1349),'frog/frame_1350.png');
+for(let i=0;i<90;i++)assert.equal(frogTestPose(i).eyeScreenRight,0);
+assert.equal(frogTestPose(36).eyeScreenLeft,1);
+assert.equal(frogTestPose(89).eyeScreenLeft,0);
+let drawn=false;
+const ctx={canvas:{width:1080,height:1920},save(){},setTransform(){},drawImage(){
+  assert.equal(this.imageSmoothingEnabled,false);drawn=true;
+},restore(){}};
+blitScene({width:360,height:640},ctx);
+assert.ok(drawn);
+assert.throws(()=>blitScene({width:350,height:640},ctx));
+console.log('Passed pose, spark determinism, frame mapping and scale checks');
