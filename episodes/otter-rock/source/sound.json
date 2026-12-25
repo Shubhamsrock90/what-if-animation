@@ -1,0 +1,564 @@
+{
+ "name": "Dusk Facts - Why does this sea otter keep a rock under her arm?",
+ "fps": 30,
+ "frames": 1368,
+ "rate": 48000,
+ "seed": 27006,
+ "loop": false,
+ "bed": "air",
+ "bedRmsDb": -43,
+ "interior": {
+  "start": 381,
+  "end": 480,
+  "fade": 8,
+  "db": -7
+ },
+ "slow": [
+  {
+   "start": 816,
+   "end": 864,
+   "ramp": 6,
+   "rate": 0.35,
+   "hit": 837
+  }
+ ],
+ "quiet": [
+  {
+   "start": 717,
+   "end": 870,
+   "fade": 7,
+   "db": -5
+  },
+  {
+   "start": 897,
+   "end": 1122,
+   "fade": 7,
+   "db": -3
+  },
+  {
+   "start": 1338,
+   "end": 1367,
+   "fade": 6,
+   "db": -3
+  }
+ ],
+ "events": [
+  {
+   "id": "o01",
+   "shot": 1,
+   "frame": 2,
+   "frames": 10,
+   "kind": "drop",
+   "db": -25,
+   "pan": -0.1,
+   "pitch": 0.82,
+   "action": "Bead falls off the white stripe"
+  },
+  {
+   "id": "o02",
+   "shot": 1,
+   "frame": 15,
+   "frames": 8,
+   "kind": "ripples",
+   "db": -31,
+   "pan": 0.1,
+   "pitch": 1.0,
+   "action": "Bead lands in the water"
+  },
+  {
+   "id": "o03",
+   "shot": 1,
+   "frame": 39,
+   "frames": 26,
+   "kind": "wash",
+   "db": -31,
+   "pan": 0.2,
+   "pitch": 1.0,
+   "action": "Water laps her flank"
+  },
+  {
+   "id": "o04",
+   "shot": 1,
+   "frame": 64,
+   "frames": 14,
+   "kind": "brush",
+   "db": -29,
+   "pan": -0.2,
+   "pitch": 1.0,
+   "action": "Foreleg lifts: fold under her arm"
+  },
+  {
+   "id": "o05",
+   "shot": 1,
+   "frame": 156,
+   "frames": 22,
+   "kind": "brush",
+   "db": -29,
+   "pan": -0.15,
+   "pitch": 1.0,
+   "action": "Fur parts around the stone"
+  },
+  {
+   "id": "o06",
+   "shot": 1,
+   "frame": 182,
+   "frames": 14,
+   "kind": "tuck",
+   "db": -22,
+   "pan": -0.15,
+   "pitch": 1.0,
+   "action": "Soft tuck: stripe disappears"
+  },
+  {
+   "id": "o07",
+   "shot": 1,
+   "frame": 198,
+   "frames": 20,
+   "kind": "wash",
+   "db": -32,
+   "pan": 0.15,
+   "pitch": 1.0,
+   "action": "Water settles"
+  },
+  {
+   "id": "o08",
+   "shot": 1,
+   "frame": 237,
+   "frames": 18,
+   "kind": "brush",
+   "db": -28,
+   "pan": -0.1,
+   "pitch": 0.9,
+   "action": "Loose skin fold opens"
+  },
+  {
+   "id": "o09",
+   "shot": 1,
+   "frame": 249,
+   "frames": 16,
+   "kind": "press",
+   "db": -28,
+   "pan": 0.0,
+   "pitch": 1.2,
+   "action": "Pocket shows the stone"
+  },
+  {
+   "id": "o10",
+   "shot": 1,
+   "frame": 306,
+   "frames": 12,
+   "kind": "press",
+   "db": -31,
+   "pan": 0.0,
+   "pitch": 1.1,
+   "action": "Pouch flexes"
+  },
+  {
+   "id": "o11",
+   "shot": 1,
+   "frame": 322,
+   "frames": 14,
+   "kind": "tuck",
+   "db": -27,
+   "pan": -0.1,
+   "pitch": 1.0,
+   "action": "Fold closes"
+  },
+  {
+   "id": "o12",
+   "shot": 1,
+   "frame": 344,
+   "frames": 12,
+   "kind": "ripples",
+   "db": -31,
+   "pan": 0.2,
+   "pitch": 1.1,
+   "action": "Free paws flick water"
+  },
+  {
+   "id": "o13",
+   "shot": 1,
+   "frame": 379,
+   "frames": 24,
+   "kind": "wash",
+   "db": -22,
+   "pan": 0.0,
+   "pitch": 0.9,
+   "action": "Dive splash"
+  },
+  {
+   "id": "o14",
+   "shot": 1,
+   "frame": 387,
+   "frames": 24,
+   "kind": "hush",
+   "db": -27,
+   "pan": 0.0,
+   "pitch": 0.8,
+   "action": "Below the waterline"
+  },
+  {
+   "id": "o15",
+   "shot": 1,
+   "frame": 393,
+   "frames": 18,
+   "kind": "ripples",
+   "db": -29,
+   "pan": -0.2,
+   "pitch": 0.69,
+   "action": "Bubbles leave the coat"
+  },
+  {
+   "id": "o16",
+   "shot": 1,
+   "frame": 405,
+   "frames": 14,
+   "kind": "sand",
+   "db": -26,
+   "pan": -0.15,
+   "pitch": 1.0,
+   "action": "First paw digs sand"
+  },
+  {
+   "id": "o17",
+   "shot": 1,
+   "frame": 420,
+   "frames": 14,
+   "kind": "sand",
+   "db": -27,
+   "pan": 0.15,
+   "pitch": 1.0,
+   "action": "Other paw digs"
+  },
+  {
+   "id": "o18",
+   "shot": 1,
+   "frame": 435,
+   "frames": 16,
+   "kind": "sand",
+   "db": -27,
+   "pan": 0.0,
+   "pitch": 0.9,
+   "action": "Clam uncovered"
+  },
+  {
+   "id": "o19",
+   "shot": 1,
+   "frame": 450,
+   "frames": 12,
+   "kind": "tuck",
+   "db": -25,
+   "pan": 0.0,
+   "pitch": 1.0,
+   "action": "Paws cup the clam"
+  },
+  {
+   "id": "o20",
+   "shot": 1,
+   "frame": 458,
+   "frames": 24,
+   "kind": "hush",
+   "db": -30,
+   "pan": 0.1,
+   "pitch": 1.0,
+   "action": "Rise through kelp"
+  },
+  {
+   "id": "o21",
+   "shot": 1,
+   "frame": 481,
+   "frames": 26,
+   "kind": "wash",
+   "db": -21,
+   "pan": -0.1,
+   "pitch": 1.0,
+   "action": "Surface breaks"
+  },
+  {
+   "id": "o22",
+   "shot": 1,
+   "frame": 494,
+   "frames": 14,
+   "kind": "drop",
+   "db": -28,
+   "pan": 0.2,
+   "pitch": 0.75,
+   "action": "Whiskers drain"
+  },
+  {
+   "id": "o23",
+   "shot": 1,
+   "frame": 513,
+   "frames": 30,
+   "kind": "wash",
+   "db": -31,
+   "pan": 0.1,
+   "pitch": 0.9,
+   "action": "Floating bob on her back"
+  },
+  {
+   "id": "o24",
+   "shot": 1,
+   "frame": 538,
+   "frames": 14,
+   "kind": "brush",
+   "db": -28,
+   "pan": -0.15,
+   "pitch": 1.0,
+   "action": "Paw finds the pocket"
+  },
+  {
+   "id": "o25",
+   "shot": 1,
+   "frame": 554,
+   "frames": 14,
+   "kind": "tuck",
+   "db": -25,
+   "pan": 0.0,
+   "pitch": 1.0,
+   "action": "Stripe reappears"
+  },
+  {
+   "id": "o26",
+   "shot": 1,
+   "frame": 586,
+   "frames": 14,
+   "kind": "press",
+   "db": -26,
+   "pan": 0.0,
+   "pitch": 0.9,
+   "action": "Rock set on her chest"
+  },
+  {
+   "id": "o27",
+   "shot": 1,
+   "frame": 589,
+   "frames": 12,
+   "kind": "tuck",
+   "db": -25,
+   "pan": 0.0,
+   "pitch": 0.8,
+   "action": "Rock settles in fur"
+  },
+  {
+   "id": "o28",
+   "shot": 1,
+   "frame": 630,
+   "frames": 26,
+   "kind": "wash",
+   "db": -32,
+   "pan": -0.1,
+   "pitch": 1.0,
+   "action": "Swell rocks her"
+  },
+  {
+   "id": "o29",
+   "shot": 1,
+   "frame": 675,
+   "frames": 14,
+   "kind": "brush",
+   "db": -29,
+   "pan": 0.05,
+   "pitch": 1.0,
+   "action": "Clam raised"
+  },
+  {
+   "id": "o30",
+   "shot": 1,
+   "frame": 729,
+   "frames": 10,
+   "kind": "knock",
+   "db": -20,
+   "pan": 0.0,
+   "pitch": 1.04,
+   "action": "Strike 1: shell intact"
+  },
+  {
+   "id": "o31",
+   "shot": 1,
+   "frame": 765,
+   "frames": 11,
+   "kind": "knock",
+   "db": -19,
+   "pan": 0.0,
+   "pitch": 0.91,
+   "action": "Strike 2: hairline"
+  },
+  {
+   "id": "o32",
+   "shot": 1,
+   "frame": 766,
+   "frames": 6,
+   "kind": "fissure",
+   "db": -26,
+   "pan": 0.04,
+   "pitch": 1.0,
+   "action": "Tiny split after strike 2"
+  },
+  {
+   "id": "o33",
+   "shot": 1,
+   "frame": 792,
+   "frames": 18,
+   "kind": "hush",
+   "db": -30,
+   "pan": 0.0,
+   "pitch": 1.0,
+   "action": "Pause, draw back"
+  },
+  {
+   "id": "o34",
+   "shot": 1,
+   "frame": 816,
+   "frames": 22,
+   "kind": "hush",
+   "db": -22,
+   "pan": 0.0,
+   "pitch": 0.55,
+   "action": "Slow-motion whoosh into strike 3"
+  },
+  {
+   "id": "o35",
+   "shot": 1,
+   "frame": 837,
+   "frames": 22,
+   "kind": "knock",
+   "db": -17,
+   "pan": 0.0,
+   "pitch": 0.7,
+   "action": "Strike 3 (slow-mo): decisive hit"
+  },
+  {
+   "id": "o36",
+   "shot": 1,
+   "frame": 838,
+   "frames": 20,
+   "kind": "fissure",
+   "db": -19,
+   "pan": -0.03,
+   "pitch": 0.7,
+   "action": "Slow-mo crack, halves part"
+  },
+  {
+   "id": "o37",
+   "shot": 1,
+   "frame": 852,
+   "frames": 10,
+   "kind": "drop",
+   "db": -29,
+   "pan": 0.14,
+   "pitch": 1.1,
+   "action": "Bead falls away"
+  },
+  {
+   "id": "o38",
+   "shot": 1,
+   "frame": 873,
+   "frames": 14,
+   "kind": "tuck",
+   "db": -30,
+   "pan": 0.0,
+   "pitch": 1.3,
+   "action": "First happy bite"
+  },
+  {
+   "id": "o39",
+   "shot": 1,
+   "frame": 900,
+   "frames": 24,
+   "kind": "wash",
+   "db": -33,
+   "pan": -0.1,
+   "pitch": 1.0,
+   "action": "Gentle water under the fact"
+  },
+  {
+   "id": "o40",
+   "shot": 1,
+   "frame": 976,
+   "frames": 10,
+   "kind": "pluck",
+   "db": -33,
+   "pan": 0.0,
+   "pitch": 1.0,
+   "action": "Teeth appear"
+  },
+  {
+   "id": "o41",
+   "shot": 1,
+   "frame": 993,
+   "frames": 14,
+   "kind": "ripples",
+   "db": -32,
+   "pan": 0.1,
+   "pitch": 0.8,
+   "action": "Shell halves drift off"
+  },
+  {
+   "id": "o42",
+   "shot": 1,
+   "frame": 1062,
+   "frames": 8,
+   "kind": "knock",
+   "db": -32,
+   "pan": 0.0,
+   "pitch": 1.1,
+   "action": "Rock icon glints"
+  },
+  {
+   "id": "o43",
+   "shot": 1,
+   "frame": 1138,
+   "frames": 14,
+   "kind": "brush",
+   "db": -29,
+   "pan": 0.0,
+   "pitch": 1.0,
+   "action": "Paw lifts the rock"
+  },
+  {
+   "id": "o44",
+   "shot": 1,
+   "frame": 1197,
+   "frames": 14,
+   "kind": "tuck",
+   "db": -22,
+   "pan": -0.12,
+   "pitch": 1.0,
+   "action": "Stripe slips back into the pocket"
+  },
+  {
+   "id": "o45",
+   "shot": 1,
+   "frame": 1212,
+   "frames": 26,
+   "kind": "wash",
+   "db": -28,
+   "pan": 0.1,
+   "pitch": 0.9,
+   "action": "Gentle splash as she drifts"
+  },
+  {
+   "id": "o46",
+   "shot": 1,
+   "frame": 1270,
+   "frames": 10,
+   "kind": "pluck",
+   "db": -32,
+   "pan": 0.0,
+   "pitch": 0.9,
+   "action": "2 or 3? appears"
+  },
+  {
+   "id": "o47",
+   "shot": 1,
+   "frame": 1299,
+   "frames": 30,
+   "kind": "wash",
+   "db": -32,
+   "pan": -0.15,
+   "pitch": 1.0,
+   "action": "Floating bob"
+  }
+ ]
+}

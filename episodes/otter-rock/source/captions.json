@@ -1,0 +1,946 @@
+{
+ "fps": 30,
+ "duration": 45.6,
+ "frames": 1368,
+ "clips": [
+  [
+   "b1a",
+   0.3
+  ],
+  [
+   "b1b",
+   3.2
+  ],
+  [
+   "b2",
+   6.95
+  ],
+  [
+   "b3",
+   12.85
+  ],
+  [
+   "b4a",
+   16.1
+  ],
+  [
+   "b4b",
+   19.15
+  ],
+  [
+   "b5a",
+   22.3
+  ],
+  [
+   "b5one",
+   24.25
+  ],
+  [
+   "b5two",
+   25.45
+  ],
+  [
+   "b6a",
+   29.7
+  ],
+  [
+   "b6b",
+   35.1
+  ],
+  [
+   "b7",
+   37.6
+  ],
+  [
+   "b8",
+   40.6
+  ]
+ ],
+ "hits": [
+  24.3,
+  25.5,
+  27.9
+ ],
+ "words": [
+  {
+   "word": "Why",
+   "start": 0.4,
+   "end": 0.639,
+   "clip": "b1a",
+   "show_until": 0.653,
+   "gold": false
+  },
+  {
+   "word": "does",
+   "start": 0.653,
+   "end": 0.786,
+   "clip": "b1a",
+   "show_until": 0.799,
+   "gold": false
+  },
+  {
+   "word": "this",
+   "start": 0.799,
+   "end": 0.958,
+   "clip": "b1a",
+   "show_until": 0.972,
+   "gold": false
+  },
+  {
+   "word": "sea",
+   "start": 0.972,
+   "end": 1.198,
+   "clip": "b1a",
+   "show_until": 1.211,
+   "gold": false
+  },
+  {
+   "word": "otter",
+   "start": 1.211,
+   "end": 1.49,
+   "clip": "b1a",
+   "show_until": 1.504,
+   "gold": false
+  },
+  {
+   "word": "keep",
+   "start": 1.504,
+   "end": 1.716,
+   "clip": "b1a",
+   "show_until": 1.73,
+   "gold": false
+  },
+  {
+   "word": "a",
+   "start": 1.73,
+   "end": 1.77,
+   "clip": "b1a",
+   "show_until": 1.783,
+   "gold": false
+  },
+  {
+   "word": "rock",
+   "start": 1.783,
+   "end": 2.142,
+   "clip": "b1a",
+   "show_until": 2.155,
+   "gold": true
+  },
+  {
+   "word": "under",
+   "start": 2.155,
+   "end": 2.355,
+   "clip": "b1a",
+   "show_until": 2.368,
+   "gold": false
+  },
+  {
+   "word": "her",
+   "start": 2.368,
+   "end": 2.488,
+   "clip": "b1a",
+   "show_until": 2.501,
+   "gold": false
+  },
+  {
+   "word": "arm",
+   "start": 2.501,
+   "end": 2.82,
+   "clip": "b1a",
+   "show_until": 3.17,
+   "gold": false
+  },
+  {
+   "word": "Watch",
+   "start": 3.3,
+   "end": 3.805,
+   "clip": "b1b",
+   "show_until": 4.155,
+   "gold": false
+  },
+  {
+   "word": "The",
+   "start": 4.194,
+   "end": 4.394,
+   "clip": "b1b",
+   "show_until": 4.407,
+   "gold": false
+  },
+  {
+   "word": "white",
+   "start": 4.407,
+   "end": 4.646,
+   "clip": "b1b",
+   "show_until": 4.66,
+   "gold": false
+  },
+  {
+   "word": "stripe",
+   "start": 4.66,
+   "end": 5.045,
+   "clip": "b1b",
+   "show_until": 5.298,
+   "gold": true
+  },
+  {
+   "word": "tucked",
+   "start": 5.298,
+   "end": 5.511,
+   "clip": "b1b",
+   "show_until": 5.524,
+   "gold": false
+  },
+  {
+   "word": "away",
+   "start": 5.524,
+   "end": 5.843,
+   "clip": "b1b",
+   "show_until": 6.193,
+   "gold": false
+  },
+  {
+   "word": "Gone",
+   "start": 6.229,
+   "end": 6.734,
+   "clip": "b1b",
+   "show_until": 7.05,
+   "gold": true
+  },
+  {
+   "word": "She",
+   "start": 7.05,
+   "end": 7.303,
+   "clip": "b2",
+   "show_until": 7.316,
+   "gold": false
+  },
+  {
+   "word": "has",
+   "start": 7.316,
+   "end": 7.462,
+   "clip": "b2",
+   "show_until": 7.476,
+   "gold": false
+  },
+  {
+   "word": "a",
+   "start": 7.476,
+   "end": 7.515,
+   "clip": "b2",
+   "show_until": 7.529,
+   "gold": false
+  },
+  {
+   "word": "loose",
+   "start": 7.529,
+   "end": 7.888,
+   "clip": "b2",
+   "show_until": 7.901,
+   "gold": false
+  },
+  {
+   "word": "skin",
+   "start": 7.901,
+   "end": 8.14,
+   "clip": "b2",
+   "show_until": 8.154,
+   "gold": false
+  },
+  {
+   "word": "pocket",
+   "start": 8.154,
+   "end": 8.566,
+   "clip": "b2",
+   "show_until": 8.579,
+   "gold": true
+  },
+  {
+   "word": "under",
+   "start": 8.579,
+   "end": 8.805,
+   "clip": "b2",
+   "show_until": 8.819,
+   "gold": false
+  },
+  {
+   "word": "her",
+   "start": 8.819,
+   "end": 8.952,
+   "clip": "b2",
+   "show_until": 8.965,
+   "gold": false
+  },
+  {
+   "word": "front",
+   "start": 8.965,
+   "end": 9.231,
+   "clip": "b2",
+   "show_until": 9.244,
+   "gold": false
+  },
+  {
+   "word": "leg",
+   "start": 9.244,
+   "end": 9.59,
+   "clip": "b2",
+   "show_until": 9.94,
+   "gold": false
+  },
+  {
+   "word": "A",
+   "start": 9.979,
+   "end": 10.165,
+   "clip": "b2",
+   "show_until": 10.178,
+   "gold": false
+  },
+  {
+   "word": "built-in",
+   "start": 10.178,
+   "end": 10.497,
+   "clip": "b2",
+   "show_until": 10.511,
+   "gold": false
+  },
+  {
+   "word": "pouch",
+   "start": 10.511,
+   "end": 10.976,
+   "clip": "b2",
+   "show_until": 11.269,
+   "gold": true
+  },
+  {
+   "word": "so",
+   "start": 11.269,
+   "end": 11.388,
+   "clip": "b2",
+   "show_until": 11.402,
+   "gold": false
+  },
+  {
+   "word": "her",
+   "start": 11.402,
+   "end": 11.535,
+   "clip": "b2",
+   "show_until": 11.548,
+   "gold": false
+  },
+  {
+   "word": "paws",
+   "start": 11.548,
+   "end": 11.907,
+   "clip": "b2",
+   "show_until": 11.92,
+   "gold": false
+  },
+  {
+   "word": "stay",
+   "start": 11.92,
+   "end": 12.16,
+   "clip": "b2",
+   "show_until": 12.173,
+   "gold": false
+  },
+  {
+   "word": "free",
+   "start": 12.173,
+   "end": 12.625,
+   "clip": "b2",
+   "show_until": 12.95,
+   "gold": true
+  },
+  {
+   "word": "Free",
+   "start": 12.95,
+   "end": 13.216,
+   "clip": "b3",
+   "show_until": 13.229,
+   "gold": true
+  },
+  {
+   "word": "to",
+   "start": 13.229,
+   "end": 13.296,
+   "clip": "b3",
+   "show_until": 13.309,
+   "gold": false
+  },
+  {
+   "word": "dig",
+   "start": 13.309,
+   "end": 13.681,
+   "clip": "b3",
+   "show_until": 14.031,
+   "gold": true
+  },
+  {
+   "word": "She",
+   "start": 16.2,
+   "end": 16.453,
+   "clip": "b4a",
+   "show_until": 16.466,
+   "gold": false
+  },
+  {
+   "word": "floats",
+   "start": 16.466,
+   "end": 16.838,
+   "clip": "b4a",
+   "show_until": 16.852,
+   "gold": false
+  },
+  {
+   "word": "on",
+   "start": 16.852,
+   "end": 16.958,
+   "clip": "b4a",
+   "show_until": 16.971,
+   "gold": false
+  },
+  {
+   "word": "her",
+   "start": 16.971,
+   "end": 17.091,
+   "clip": "b4a",
+   "show_until": 17.104,
+   "gold": false
+  },
+  {
+   "word": "back",
+   "start": 17.104,
+   "end": 17.477,
+   "clip": "b4a",
+   "show_until": 17.827,
+   "gold": true
+  },
+  {
+   "word": "and",
+   "start": 17.902,
+   "end": 17.995,
+   "clip": "b4a",
+   "show_until": 18.009,
+   "gold": false
+  },
+  {
+   "word": "out",
+   "start": 18.009,
+   "end": 18.155,
+   "clip": "b4a",
+   "show_until": 18.168,
+   "gold": false
+  },
+  {
+   "word": "comes",
+   "start": 18.168,
+   "end": 18.407,
+   "clip": "b4a",
+   "show_until": 18.421,
+   "gold": false
+  },
+  {
+   "word": "the",
+   "start": 18.421,
+   "end": 18.501,
+   "clip": "b4a",
+   "show_until": 18.514,
+   "gold": false
+  },
+  {
+   "word": "rock",
+   "start": 18.514,
+   "end": 18.913,
+   "clip": "b4a",
+   "show_until": 19.25,
+   "gold": true
+  },
+  {
+   "word": "Her",
+   "start": 19.25,
+   "end": 19.476,
+   "clip": "b4b",
+   "show_until": 19.489,
+   "gold": false
+  },
+  {
+   "word": "chest",
+   "start": 19.489,
+   "end": 19.862,
+   "clip": "b4b",
+   "show_until": 19.875,
+   "gold": false
+  },
+  {
+   "word": "is",
+   "start": 19.875,
+   "end": 19.968,
+   "clip": "b4b",
+   "show_until": 19.981,
+   "gold": false
+  },
+  {
+   "word": "the",
+   "start": 19.981,
+   "end": 20.074,
+   "clip": "b4b",
+   "show_until": 20.088,
+   "gold": false
+  },
+  {
+   "word": "table",
+   "start": 20.088,
+   "end": 20.513,
+   "clip": "b4b",
+   "show_until": 20.863,
+   "gold": true
+  },
+  {
+   "word": "The",
+   "start": 20.902,
+   "end": 21.088,
+   "clip": "b4b",
+   "show_until": 21.102,
+   "gold": false
+  },
+  {
+   "word": "rock",
+   "start": 21.102,
+   "end": 21.461,
+   "clip": "b4b",
+   "show_until": 21.474,
+   "gold": true
+  },
+  {
+   "word": "is",
+   "start": 21.474,
+   "end": 21.567,
+   "clip": "b4b",
+   "show_until": 21.58,
+   "gold": false
+  },
+  {
+   "word": "the",
+   "start": 21.58,
+   "end": 21.673,
+   "clip": "b4b",
+   "show_until": 21.687,
+   "gold": false
+  },
+  {
+   "word": "anvil",
+   "start": 21.687,
+   "end": 22.152,
+   "clip": "b4b",
+   "show_until": 22.4,
+   "gold": true
+  },
+  {
+   "word": "She",
+   "start": 22.4,
+   "end": 22.653,
+   "clip": "b5a",
+   "show_until": 22.666,
+   "gold": false
+  },
+  {
+   "word": "swings",
+   "start": 22.666,
+   "end": 23.025,
+   "clip": "b5a",
+   "show_until": 23.038,
+   "gold": false
+  },
+  {
+   "word": "the",
+   "start": 23.038,
+   "end": 23.131,
+   "clip": "b5a",
+   "show_until": 23.145,
+   "gold": false
+  },
+  {
+   "word": "clam",
+   "start": 23.145,
+   "end": 23.464,
+   "clip": "b5a",
+   "show_until": 23.477,
+   "gold": false
+  },
+  {
+   "word": "down",
+   "start": 23.477,
+   "end": 23.836,
+   "clip": "b5a",
+   "show_until": 24.186,
+   "gold": false
+  },
+  {
+   "word": "One",
+   "start": 24.35,
+   "end": 24.749,
+   "clip": "b5one",
+   "show_until": 25.099,
+   "gold": true
+  },
+  {
+   "word": "Two",
+   "start": 25.55,
+   "end": 25.962,
+   "clip": "b5two",
+   "show_until": 26.312,
+   "gold": true
+  },
+  {
+   "word": "In",
+   "start": 29.8,
+   "end": 29.986,
+   "clip": "b6a",
+   "show_until": 29.999,
+   "gold": false
+  },
+  {
+   "word": "a",
+   "start": 29.999,
+   "end": 30.066,
+   "clip": "b6a",
+   "show_until": 30.079,
+   "gold": false
+  },
+  {
+   "word": "study",
+   "start": 30.079,
+   "end": 30.465,
+   "clip": "b6a",
+   "show_until": 30.478,
+   "gold": false
+  },
+  {
+   "word": "of",
+   "start": 30.478,
+   "end": 30.585,
+   "clip": "b6a",
+   "show_until": 30.598,
+   "gold": false
+  },
+  {
+   "word": "196",
+   "start": 30.598,
+   "end": 31.688,
+   "clip": "b6a",
+   "show_until": 31.702,
+   "gold": true
+  },
+  {
+   "word": "sea",
+   "start": 31.702,
+   "end": 31.914,
+   "clip": "b6a",
+   "show_until": 31.928,
+   "gold": false
+  },
+  {
+   "word": "otters",
+   "start": 31.928,
+   "end": 32.42,
+   "clip": "b6a",
+   "show_until": 32.579,
+   "gold": false
+  },
+  {
+   "word": "tool",
+   "start": 32.579,
+   "end": 32.872,
+   "clip": "b6a",
+   "show_until": 32.885,
+   "gold": false
+  },
+  {
+   "word": "users",
+   "start": 32.885,
+   "end": 33.284,
+   "clip": "b6a",
+   "show_until": 33.297,
+   "gold": false
+  },
+  {
+   "word": "had",
+   "start": 33.297,
+   "end": 33.444,
+   "clip": "b6a",
+   "show_until": 33.457,
+   "gold": false
+  },
+  {
+   "word": "far",
+   "start": 33.457,
+   "end": 33.829,
+   "clip": "b6a",
+   "show_until": 33.843,
+   "gold": false
+  },
+  {
+   "word": "less",
+   "start": 33.843,
+   "end": 34.055,
+   "clip": "b6a",
+   "show_until": 34.069,
+   "gold": false
+  },
+  {
+   "word": "tooth",
+   "start": 34.069,
+   "end": 34.361,
+   "clip": "b6a",
+   "show_until": 34.374,
+   "gold": false
+  },
+  {
+   "word": "damage",
+   "start": 34.374,
+   "end": 34.906,
+   "clip": "b6a",
+   "show_until": 35.2,
+   "gold": false
+  },
+  {
+   "word": "The",
+   "start": 35.2,
+   "end": 35.386,
+   "clip": "b6b",
+   "show_until": 35.399,
+   "gold": false
+  },
+  {
+   "word": "rock",
+   "start": 35.399,
+   "end": 35.705,
+   "clip": "b6b",
+   "show_until": 35.719,
+   "gold": true
+  },
+  {
+   "word": "does",
+   "start": 35.719,
+   "end": 35.865,
+   "clip": "b6b",
+   "show_until": 35.878,
+   "gold": false
+  },
+  {
+   "word": "the",
+   "start": 35.878,
+   "end": 35.971,
+   "clip": "b6b",
+   "show_until": 35.985,
+   "gold": false
+  },
+  {
+   "word": "breaking",
+   "start": 35.985,
+   "end": 36.503,
+   "clip": "b6b",
+   "show_until": 36.796,
+   "gold": false
+  },
+  {
+   "word": "not",
+   "start": 36.796,
+   "end": 36.915,
+   "clip": "b6b",
+   "show_until": 36.929,
+   "gold": false
+  },
+  {
+   "word": "her",
+   "start": 36.929,
+   "end": 37.048,
+   "clip": "b6b",
+   "show_until": 37.062,
+   "gold": false
+  },
+  {
+   "word": "teeth",
+   "start": 37.062,
+   "end": 37.514,
+   "clip": "b6b",
+   "show_until": 37.7,
+   "gold": true
+  },
+  {
+   "word": "Done",
+   "start": 37.7,
+   "end": 38.086,
+   "clip": "b7",
+   "show_until": 38.436,
+   "gold": false
+  },
+  {
+   "word": "The",
+   "start": 38.474,
+   "end": 38.647,
+   "clip": "b7",
+   "show_until": 38.661,
+   "gold": false
+  },
+  {
+   "word": "rock",
+   "start": 38.661,
+   "end": 38.98,
+   "clip": "b7",
+   "show_until": 38.993,
+   "gold": true
+  },
+  {
+   "word": "goes",
+   "start": 38.993,
+   "end": 39.259,
+   "clip": "b7",
+   "show_until": 39.272,
+   "gold": false
+  },
+  {
+   "word": "right",
+   "start": 39.272,
+   "end": 39.565,
+   "clip": "b7",
+   "show_until": 39.578,
+   "gold": false
+  },
+  {
+   "word": "back",
+   "start": 39.578,
+   "end": 39.844,
+   "clip": "b7",
+   "show_until": 39.857,
+   "gold": true
+  },
+  {
+   "word": "in",
+   "start": 39.857,
+   "end": 39.924,
+   "clip": "b7",
+   "show_until": 39.937,
+   "gold": false
+  },
+  {
+   "word": "the",
+   "start": 39.937,
+   "end": 40.017,
+   "clip": "b7",
+   "show_until": 40.03,
+   "gold": false
+  },
+  {
+   "word": "pocket",
+   "start": 40.03,
+   "end": 40.509,
+   "clip": "b7",
+   "show_until": 40.7,
+   "gold": true
+  },
+  {
+   "word": "Which",
+   "start": 40.7,
+   "end": 40.966,
+   "clip": "b8",
+   "show_until": 40.979,
+   "gold": false
+  },
+  {
+   "word": "tap",
+   "start": 40.979,
+   "end": 41.219,
+   "clip": "b8",
+   "show_until": 41.232,
+   "gold": false
+  },
+  {
+   "word": "cracked",
+   "start": 41.232,
+   "end": 41.551,
+   "clip": "b8",
+   "show_until": 41.564,
+   "gold": false
+  },
+  {
+   "word": "it",
+   "start": 41.564,
+   "end": 41.684,
+   "clip": "b8",
+   "show_until": 42.034,
+   "gold": false
+  },
+  {
+   "word": "The",
+   "start": 42.073,
+   "end": 42.246,
+   "clip": "b8",
+   "show_until": 42.259,
+   "gold": false
+  },
+  {
+   "word": "second",
+   "start": 42.259,
+   "end": 42.685,
+   "clip": "b8",
+   "show_until": 42.964,
+   "gold": true
+  },
+  {
+   "word": "or",
+   "start": 42.964,
+   "end": 43.03,
+   "clip": "b8",
+   "show_until": 43.044,
+   "gold": false
+  },
+  {
+   "word": "the",
+   "start": 43.044,
+   "end": 43.15,
+   "clip": "b8",
+   "show_until": 43.163,
+   "gold": false
+  },
+  {
+   "word": "third",
+   "start": 43.163,
+   "end": 43.576,
+   "clip": "b8",
+   "show_until": 43.926,
+   "gold": true
+  },
+  {
+   "word": "Comment",
+   "start": 43.961,
+   "end": 44.36,
+   "clip": "b8",
+   "show_until": 44.373,
+   "gold": false
+  },
+  {
+   "word": "two",
+   "start": 44.373,
+   "end": 44.653,
+   "clip": "b8",
+   "show_until": 44.905,
+   "gold": true
+  },
+  {
+   "word": "or",
+   "start": 44.905,
+   "end": 45.012,
+   "clip": "b8",
+   "show_until": 45.025,
+   "gold": false
+  },
+  {
+   "word": "three",
+   "start": 45.025,
+   "end": 45.451,
+   "clip": "b8",
+   "show_until": 45.801,
+   "gold": true
+  }
+ ]
+}

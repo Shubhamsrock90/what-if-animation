@@ -1,0 +1,30 @@
+{
+  "method": "Local procedural synthesis from equations and seeded noise",
+  "inputAudio": [],
+  "sampleLibraries": [],
+  "generatedWith": "synth-sfx.mjs",
+  "sourceSha256": "4659f699fea2f3b484835e61f4ad96f6a889b56194156bf8c727a221c1225a39",
+  "cueSha256": "f7b6e1ebfb42fa8ae6e6d964cf889e1e52804ee8a9dfbb947c789b36122195ef",
+  "sampleRateHz": 48000,
+  "channels": 2,
+  "samplesPerChannel": 2188800,
+  "seed": 27006,
+  "cues": 47,
+  "outputs": [
+    {
+      "name": "ambience.wav",
+      "sha256": "39fe19a28c9f7ab5b7b066cd62822d26bca5944a0cc9bc8f76b676bdeea66659",
+      "samplePeakDbFS": -28.09
+    },
+    {
+      "name": "accents.wav",
+      "sha256": "2b3d8cc6ce4e7003b0bb710c2b397aa9ba8442e0a43c113bc7b934ca54df89aa",
+      "samplePeakDbFS": -16.99
+    },
+    {
+      "name": "sfx.wav",
+      "sha256": "bff778902df23972decf744a4b7e3c1db5ec44ccb890665b754223de60aa2b83",
+      "samplePeakDbFS": -17.06
+    }
+  ]
+}

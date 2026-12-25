@@ -1,0 +1,62 @@
+import json
+from timing import FRAMES, H1, H2, H3
+F=lambda s:int(round(s*30))
+E=[ # (sec, frames, kind, db, pitch, pan, action)
+ (0.05,10,"drop",-25,0.82,-0.1,"Bead falls off the white stripe"),
+ (0.50,8,"ripples",-31,1.0,0.1,"Bead lands in the water"),
+ (1.30,26,"wash",-31,1.0,0.2,"Water laps her flank"),
+ (2.15,14,"brush",-29,1.0,-0.2,"Foreleg lifts: fold under her arm"),
+ (5.20,22,"brush",-29,1.0,-0.15,"Fur parts around the stone"),
+ (6.05,14,"tuck",-22,1.0,-0.15,"Soft tuck: stripe disappears"),
+ (6.60,20,"wash",-32,1.0,0.15,"Water settles"),
+ (7.90,18,"brush",-28,0.9,-0.1,"Loose skin fold opens"),
+ (8.30,16,"press",-28,1.2,0.0,"Pocket shows the stone"),
+ (10.20,12,"press",-31,1.1,0.0,"Pouch flexes"),
+ (10.75,14,"tuck",-27,1.0,-0.1,"Fold closes"),
+ (11.45,12,"ripples",-31,1.1,0.2,"Free paws flick water"),
+ (12.62,24,"wash",-22,0.9,0.0,"Dive splash"),
+ (12.90,24,"hush",-27,0.8,0.0,"Below the waterline"),
+ (13.10,18,"ripples",-29,0.69,-0.2,"Bubbles leave the coat"),
+ (13.50,14,"sand",-26,1.0,-0.15,"First paw digs sand"),
+ (14.00,14,"sand",-27,1.0,0.15,"Other paw digs"),
+ (14.50,16,"sand",-27,0.9,0.0,"Clam uncovered"),
+ (15.00,12,"tuck",-25,1.0,0.0,"Paws cup the clam"),
+ (15.25,24,"hush",-30,1.0,0.1,"Rise through kelp"),
+ (16.02,26,"wash",-21,1.0,-0.1,"Surface breaks"),
+ (16.45,14,"drop",-28,0.75,0.2,"Whiskers drain"),
+ (17.10,30,"wash",-31,0.9,0.1,"Floating bob on her back"),
+ (17.95,14,"brush",-28,1.0,-0.15,"Paw finds the pocket"),
+ (18.45,14,"tuck",-25,1.0,0.0,"Stripe reappears"),
+ (19.55,14,"press",-26,0.9,0.0,"Rock set on her chest"),
+ (19.62,12,"tuck",-25,0.8,0.0,"Rock settles in fur"),
+ (21.00,26,"wash",-32,1.0,-0.1,"Swell rocks her"),
+ (22.50,14,"brush",-29,1.0,0.05,"Clam raised"),
+ (H1,10,"knock",-20,1.04,0.0,"Strike 1: shell intact"),
+ (H2,11,"knock",-19,0.91,0.0,"Strike 2: hairline"),
+ (H2+0.03,6,"fissure",-26,1.0,0.04,"Tiny split after strike 2"),
+ (26.40,18,"hush",-30,1.0,0.0,"Pause, draw back"),
+ (27.20,22,"hush",-22,0.55,0.0,"Slow-motion whoosh into strike 3"),
+ (H3,22,"knock",-17,0.7,0.0,"Strike 3 (slow-mo): decisive hit"),
+ (H3+0.03,20,"fissure",-19,0.7,-0.03,"Slow-mo crack, halves part"),
+ (H3+0.5,10,"drop",-29,1.1,0.14,"Bead falls away"),
+ (29.10,14,"tuck",-30,1.3,0.0,"First happy bite"),
+ (30.00,24,"wash",-33,1.0,-0.1,"Gentle water under the fact"),
+ (32.55,10,"pluck",-33,1.0,0.0,"Teeth appear"),
+ (33.10,14,"ripples",-32,0.8,0.1,"Shell halves drift off"),
+ (35.40,8,"knock",-32,1.1,0.0,"Rock icon glints"),
+ (37.95,14,"brush",-29,1.0,0.0,"Paw lifts the rock"),
+ (39.90,14,"tuck",-22,1.0,-0.12,"Stripe slips back into the pocket"),
+ (40.40,26,"wash",-28,0.9,0.1,"Gentle splash as she drifts"),
+ (42.35,10,"pluck",-32,0.9,0.0,"2 or 3? appears"),
+ (43.30,30,"wash",-32,1.0,-0.15,"Floating bob"),
+]
+events=[]
+for i,(s,n,k,db,p,pan,a) in enumerate(E):
+    events.append(dict(id=f"o{i+1:02d}",shot=1,frame=F(s),frames=n,kind=k,db=db,pan=pan,pitch=p,action=a))
+plan=dict(name="Dusk Facts - Why does this sea otter keep a rock under her arm?",fps=30,frames=FRAMES,rate=48000,seed=27006,
+  loop=False,bed="air",bedRmsDb=-43,interior=dict(start=F(12.7),end=F(16.0),fade=8,db=-7),
+  slow=[dict(start=F(27.2),end=F(28.8),ramp=6,rate=0.35,hit=F(H3))],
+  quiet=[dict(start=F(23.9),end=F(29.0),fade=7,db=-5),dict(start=F(29.9),end=F(37.4),fade=7,db=-3),dict(start=F(44.6),end=FRAMES-1,fade=6,db=-3)],
+  events=events)
+json.dump(plan,open("sound.json","w"),indent=1)
+print(len(events),"events")
