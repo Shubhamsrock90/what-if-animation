@@ -1,0 +1,918 @@
+[
+ {
+  "t": 0.05,
+  "kind": "fabric_settle",
+  "gain": 0.1,
+  "note": "soft cloth air as the loop starts"
+ },
+ {
+  "t": 0.25,
+  "t_end": 6.0,
+  "kind": "zip_rasp",
+  "gain": 0.3,
+  "note": "filtered-noise rasp, grains at tooth-pass rate"
+ },
+ {
+  "t": 0.3,
+  "t_end": 6.0,
+  "kind": "slider_scrape",
+  "gain": 0.1,
+  "note": "low resonant scrape of slider body on tape"
+ },
+ {
+  "t": 0.731,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -18.5,
+  "gain": 0.42
+ },
+ {
+  "t": 0.907,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -18.0,
+  "gain": 0.42
+ },
+ {
+  "t": 1.054,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -17.5,
+  "gain": 0.42
+ },
+ {
+  "t": 1.185,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -17.0,
+  "gain": 0.42
+ },
+ {
+  "t": 1.305,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -16.5,
+  "gain": 0.42
+ },
+ {
+  "t": 1.418,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -16.0,
+  "gain": 0.42
+ },
+ {
+  "t": 1.525,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -15.5,
+  "gain": 0.42
+ },
+ {
+  "t": 1.628,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -15.0,
+  "gain": 0.42
+ },
+ {
+  "t": 1.727,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -14.5,
+  "gain": 0.42
+ },
+ {
+  "t": 1.825,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -14.0,
+  "gain": 0.42
+ },
+ {
+  "t": 1.92,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -13.5,
+  "gain": 0.42
+ },
+ {
+  "t": 2.014,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -13.0,
+  "gain": 0.42
+ },
+ {
+  "t": 2.106,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -12.5,
+  "gain": 0.42
+ },
+ {
+  "t": 2.199,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -12.0,
+  "gain": 0.42
+ },
+ {
+  "t": 2.291,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -11.5,
+  "gain": 0.42
+ },
+ {
+  "t": 2.384,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -11.0,
+  "gain": 0.42
+ },
+ {
+  "t": 2.477,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -10.5,
+  "gain": 0.42
+ },
+ {
+  "t": 2.571,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -10.0,
+  "gain": 0.42
+ },
+ {
+  "t": 2.666,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -9.5,
+  "gain": 0.42
+ },
+ {
+  "t": 2.764,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -9.0,
+  "gain": 0.42
+ },
+ {
+  "t": 2.864,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -8.5,
+  "gain": 0.42
+ },
+ {
+  "t": 2.968,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -8.0,
+  "gain": 0.42
+ },
+ {
+  "t": 3.0,
+  "kind": "pullback_whoosh",
+  "gain": 0.16,
+  "note": "air move under the camera pull-back"
+ },
+ {
+  "t": 3.073,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -7.5,
+  "gain": 0.16
+ },
+ {
+  "t": 3.173,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -7.0,
+  "gain": 0.16
+ },
+ {
+  "t": 3.268,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -6.5,
+  "gain": 0.16
+ },
+ {
+  "t": 3.359,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -6.0,
+  "gain": 0.16
+ },
+ {
+  "t": 3.447,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -5.5,
+  "gain": 0.16
+ },
+ {
+  "t": 3.532,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -5.0,
+  "gain": 0.16
+ },
+ {
+  "t": 3.616,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -4.5,
+  "gain": 0.16
+ },
+ {
+  "t": 3.698,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -4.0,
+  "gain": 0.16
+ },
+ {
+  "t": 3.779,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -3.5,
+  "gain": 0.16
+ },
+ {
+  "t": 3.859,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -3.0,
+  "gain": 0.16
+ },
+ {
+  "t": 3.938,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -2.5,
+  "gain": 0.16
+ },
+ {
+  "t": 4.016,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -2.0,
+  "gain": 0.16
+ },
+ {
+  "t": 4.094,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -1.5,
+  "gain": 0.16
+ },
+ {
+  "t": 4.173,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": -1.0,
+  "gain": 0.16
+ },
+ {
+  "t": 4.251,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": -0.5,
+  "gain": 0.16
+ },
+ {
+  "t": 4.33,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 0.0,
+  "gain": 0.16
+ },
+ {
+  "t": 4.409,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 0.5,
+  "gain": 0.16
+ },
+ {
+  "t": 4.489,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 1.0,
+  "gain": 0.16
+ },
+ {
+  "t": 4.57,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 1.5,
+  "gain": 0.16
+ },
+ {
+  "t": 4.653,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 2.0,
+  "gain": 0.16
+ },
+ {
+  "t": 4.737,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 2.5,
+  "gain": 0.16
+ },
+ {
+  "t": 4.823,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 3.0,
+  "gain": 0.16
+ },
+ {
+  "t": 4.912,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 3.5,
+  "gain": 0.16
+ },
+ {
+  "t": 5.004,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 4.0,
+  "gain": 0.16
+ },
+ {
+  "t": 5.1,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 4.5,
+  "gain": 0.16
+ },
+ {
+  "t": 5.201,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 5.0,
+  "gain": 0.16
+ },
+ {
+  "t": 5.309,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 5.5,
+  "gain": 0.16
+ },
+ {
+  "t": 5.427,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 6.0,
+  "gain": 0.16
+ },
+ {
+  "t": 5.558,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 6.5,
+  "gain": 0.16
+ },
+ {
+  "t": 5.712,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 7.0,
+  "gain": 0.16
+ },
+ {
+  "t": 5.915,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 7.5,
+  "gain": 0.16
+ },
+ {
+  "t": 6.0,
+  "t_end": 10.0,
+  "kind": "zip_rasp",
+  "gain": 0.2,
+  "note": "filtered-noise rasp, grains at tooth-pass rate"
+ },
+ {
+  "t": 6.0,
+  "t_end": 14.0,
+  "kind": "slider_scrape",
+  "gain": 0.07,
+  "note": "low resonant scrape of slider body on tape"
+ },
+ {
+  "t": 6.0,
+  "kind": "cut_tick",
+  "gain": 0.22,
+  "note": "cut to cutaway"
+ },
+ {
+  "t": 6.237,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 8.0,
+  "gain": 0.34
+ },
+ {
+  "t": 6.35,
+  "kind": "xray_shimmer",
+  "gain": 0.1,
+  "note": "slider shell turns see-through"
+ },
+ {
+  "t": 6.618,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 8.5,
+  "gain": 0.34
+ },
+ {
+  "t": 7.066,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 9.0,
+  "gain": 0.34
+ },
+ {
+  "t": 7.607,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 9.5,
+  "gain": 0.34
+ },
+ {
+  "t": 8.265,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 10.0,
+  "gain": 0.34
+ },
+ {
+  "t": 9.026,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 10.5,
+  "gain": 0.34
+ },
+ {
+  "t": 9.789,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 11.0,
+  "gain": 0.34
+ },
+ {
+  "t": 10.0,
+  "t_end": 14.0,
+  "kind": "zip_rasp",
+  "gain": 0.11,
+  "note": "filtered-noise rasp, grains at tooth-pass rate"
+ },
+ {
+  "t": 10.0,
+  "kind": "cut_tick",
+  "gain": 0.18,
+  "note": "cut to slow-mo close-up"
+ },
+ {
+  "t": 10.455,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 11.5,
+  "gain": 0.55
+ },
+ {
+  "t": 11.059,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 12.0,
+  "gain": 0.55
+ },
+ {
+  "t": 11.662,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 12.5,
+  "gain": 0.55
+ },
+ {
+  "t": 12.326,
+  "kind": "tooth_lock",
+  "side": "L",
+  "y": 13.0,
+  "gain": 0.55
+ },
+ {
+  "t": 13.243,
+  "kind": "tooth_lock",
+  "side": "R",
+  "y": 13.5,
+  "gain": 0.55
+ },
+ {
+  "t": 14.0,
+  "kind": "slider_park_clack",
+  "gain": 0.3,
+  "note": "slider stops; cut to pull test"
+ },
+ {
+  "t": 14.4,
+  "kind": "fabric_stretch",
+  "gain": 0.22,
+  "note": "cloth pulled taut"
+ },
+ {
+  "t": 14.45,
+  "kind": "pull_creak",
+  "gain": 0.32,
+  "note": "stick-slip creak while the seam strains"
+ },
+ {
+  "t": 14.78,
+  "kind": "lock_tug_thud",
+  "gain": 0.85,
+  "note": "first sideways tug: teeth take the load"
+ },
+ {
+  "t": 15.3,
+  "kind": "fabric_stretch",
+  "gain": 0.22,
+  "note": "cloth pulled taut again"
+ },
+ {
+  "t": 15.35,
+  "kind": "pull_creak",
+  "gain": 0.32,
+  "note": "stick-slip creak while the seam strains"
+ },
+ {
+  "t": 15.7,
+  "kind": "lock_tug_thud",
+  "gain": 0.95,
+  "note": "second, harder tug"
+ },
+ {
+  "t": 16.4,
+  "kind": "fabric_settle",
+  "gain": 0.24,
+  "note": "tension released, fabric settles"
+ },
+ {
+  "t": 17.0,
+  "t_end": 21.0,
+  "kind": "zip_rasp",
+  "gain": 0.3,
+  "note": "filtered-noise rasp, grains at tooth-pass rate"
+ },
+ {
+  "t": 17.0,
+  "t_end": 21.0,
+  "kind": "slider_scrape",
+  "gain": 0.1,
+  "note": "low resonant scrape of slider body on tape"
+ },
+ {
+  "t": 17.0,
+  "kind": "cut_tick",
+  "gain": 0.18,
+  "note": "cut to reverse"
+ },
+ {
+  "t": 17.05,
+  "kind": "xray_shimmer",
+  "gain": 0.08,
+  "note": "x-ray on"
+ },
+ {
+  "t": 17.137,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 15.5,
+  "gain": 0.3
+ },
+ {
+  "t": 17.176,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 13.5,
+  "gain": 0.16
+ },
+ {
+  "t": 17.508,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 15.0,
+  "gain": 0.3
+ },
+ {
+  "t": 17.542,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 13.0,
+  "gain": 0.16
+ },
+ {
+  "t": 17.832,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 14.5,
+  "gain": 0.3
+ },
+ {
+  "t": 17.862,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 12.5,
+  "gain": 0.16
+ },
+ {
+  "t": 18.119,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 14.0,
+  "gain": 0.3
+ },
+ {
+  "t": 18.146,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 12.0,
+  "gain": 0.16
+ },
+ {
+  "t": 18.379,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 13.5,
+  "gain": 0.3
+ },
+ {
+  "t": 18.404,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 11.5,
+  "gain": 0.16
+ },
+ {
+  "t": 18.617,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 13.0,
+  "gain": 0.3
+ },
+ {
+  "t": 18.64,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 11.0,
+  "gain": 0.16
+ },
+ {
+  "t": 18.838,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 12.5,
+  "gain": 0.3
+ },
+ {
+  "t": 18.859,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 10.5,
+  "gain": 0.16
+ },
+ {
+  "t": 19.045,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 12.0,
+  "gain": 0.3
+ },
+ {
+  "t": 19.065,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 10.0,
+  "gain": 0.16
+ },
+ {
+  "t": 19.239,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 11.5,
+  "gain": 0.3
+ },
+ {
+  "t": 19.258,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 9.5,
+  "gain": 0.16
+ },
+ {
+  "t": 19.424,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 11.0,
+  "gain": 0.3
+ },
+ {
+  "t": 19.442,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 9.0,
+  "gain": 0.16
+ },
+ {
+  "t": 19.599,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 10.5,
+  "gain": 0.3
+ },
+ {
+  "t": 19.616,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 8.5,
+  "gain": 0.16
+ },
+ {
+  "t": 19.767,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 10.0,
+  "gain": 0.3
+ },
+ {
+  "t": 19.783,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 8.0,
+  "gain": 0.16
+ },
+ {
+  "t": 19.927,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 9.5,
+  "gain": 0.3
+ },
+ {
+  "t": 19.943,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 7.5,
+  "gain": 0.16
+ },
+ {
+  "t": 20.081,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 9.0,
+  "gain": 0.3
+ },
+ {
+  "t": 20.096,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 7.0,
+  "gain": 0.16
+ },
+ {
+  "t": 20.229,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 8.5,
+  "gain": 0.3
+ },
+ {
+  "t": 20.244,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 6.5,
+  "gain": 0.16
+ },
+ {
+  "t": 20.372,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 8.0,
+  "gain": 0.3
+ },
+ {
+  "t": 20.386,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 6.0,
+  "gain": 0.16
+ },
+ {
+  "t": 20.511,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 7.5,
+  "gain": 0.3
+ },
+ {
+  "t": 20.524,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 5.5,
+  "gain": 0.16
+ },
+ {
+  "t": 20.645,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 7.0,
+  "gain": 0.3
+ },
+ {
+  "t": 20.658,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 5.0,
+  "gain": 0.16
+ },
+ {
+  "t": 20.775,
+  "kind": "wedge_split",
+  "side": "R",
+  "y": 6.5,
+  "gain": 0.3
+ },
+ {
+  "t": 20.788,
+  "kind": "tooth_unlock",
+  "side": "R",
+  "y": 4.5,
+  "gain": 0.16
+ },
+ {
+  "t": 20.901,
+  "kind": "wedge_split",
+  "side": "L",
+  "y": 6.0,
+  "gain": 0.3
+ },
+ {
+  "t": 20.914,
+  "kind": "tooth_unlock",
+  "side": "L",
+  "y": 4.0,
+  "gain": 0.16
+ },
+ {
+  "t": 21.0,
+  "kind": "split_whoosh",
+  "gain": 0.2,
+  "note": "split-screen slides in"
+ },
+ {
+  "t": 21.42,
+  "kind": "split_clack",
+  "gain": 0.3,
+  "note": "divider lands"
+ },
+ {
+  "t": 21.62,
+  "kind": "open_rasp",
+  "gain": 0.16,
+  "note": "short rasp under OPEN label"
+ },
+ {
+  "t": 22.22,
+  "kind": "closed_click",
+  "gain": 0.32,
+  "note": "tooth lock under CLOSED label"
+ },
+ {
+  "t": 22.3,
+  "kind": "closed_click",
+  "gain": 0.26,
+  "note": "second lock"
+ },
+ {
+  "t": 22.9,
+  "kind": "split_whoosh",
+  "gain": 0.18,
+  "note": "OPEN panel expands to full frame"
+ },
+ {
+  "t": 23.4,
+  "kind": "fabric_settle",
+  "gain": 0.12,
+  "note": "soft settle into the loop seam"
+ }
+]

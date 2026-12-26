@@ -1,0 +1,10 @@
+{
+ "frames_decoded": 720,
+ "mean_luma_min": 80.44551849365234,
+ "mean_luma_max": 149.51158142089844,
+ "black_frames(<16 mean)": [],
+ "frozen_frames(diff<0.05)": [],
+ "min_consecutive_diff": 0.4283256232738495,
+ "median_consecutive_diff": 5.325298309326172,
+ "loop_seam_diff_frame0_vs_last": 1.4612783193588257
+}
